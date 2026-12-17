@@ -258,7 +258,7 @@ function agenda(){
 }
 const when=x=>{const d=new Date(x),k={day:'2-digit',month:'2-digit',year:'2-digit',timeZone:'America/Sao_Paulo'},f=v=>new Date(v).toLocaleDateString(t.loc,k),b=new Date(d-108e5);return isNaN(d)?'':`${f(d)===f(Date.now())?t.day:f(d)===f(Date.now()-864e5)?t.yst:f(d)}, ${t.hm(b.getUTCHours(),String(b.getUTCMinutes()).padStart(2,'0'))}`};
 function drawRadar(){
-  const show=!window.__static||radar.length>0;v=show?view:'monitor';$('tabs').hidden=!show;document.documentElement.dataset.v=v;document.title=v==='radar'?t.rh1:t.h1;
+  const show=true;v=show?view:'monitor';$('tabs').hidden=!show;document.documentElement.dataset.v=v;document.title=v==='radar'?t.rh1:t.h1;
   $('vm').hidden=v!=='monitor';$('vr').hidden=v!=='radar';
   document.querySelectorAll('.tabs [data-v]').forEach(b=>b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   if(v!=='radar')return;
