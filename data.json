@@ -1,6 +1,25 @@
 {
  "news": [
   {
+   "id": "2026-12-17-venda-geral-ingressos-21-dezembro",
+   "data": {
+    "title": "Venda geral de ingressos da Copa abre em 21 de dezembro",
+    "title_en": "General ticket sales for the World Cup open December 21",
+    "summary": "A terceira fase de vendas, aberta ao público geral, começa na segunda-feira, 21 de dezembro, às 10h de Brasília, no site da FIFA, e vai até 23 de março. Ingressos avulsos partem de R$ 30; nas fases anteriores houve filas virtuais de mais de quatro horas.",
+    "summary_en": "The third sales phase, open to the general public, starts Monday, December 21, at 10 a.m. Brasília time on FIFA's website and runs through March 23. Single-match tickets start at 30 reais (about US$5.50); earlier phases saw online queues of more than four hours.",
+    "why": "Amplia a base de público com ingresso e influencia a estimativa de lotação e de fluxo nos estádios.",
+    "why_en": "Broadens the ticketed audience and feeds into crowd-size and stadium-flow estimates.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "O Povo",
+    "url": "https://www.opovo.com.br/esportes/futebol/copa-do-mundo-feminina/2026/12/17/venda-geral-de-ingressos-para-a-copa-do-mundo-feminina-de-2027-comeca-na-proxima-segunda-feira.html",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T23:25:00Z"
+   }
+  },
+  {
    "id": "2026-12-17-bh-motoristas-rejeitam-proposta",
    "data": {
     "title": "Motoristas de ônibus de Belo Horizonte rejeitam proposta e mantêm greve",
@@ -388,6 +407,27 @@
    }
   },
   {
+   "id": "2026-12-02-salvador-sala-lilas-fonte-nova-metro",
+   "data": {
+    "title": "Salvador inaugura Sala Lilás na Fonte Nova e prevê espaço no metrô para dias de jogo",
+    "title_en": "Salvador opens a women's support room at Fonte Nova and plans one in the metro for match days",
+    "summary": "A Arena Fonte Nova ganhou uma Sala Lilás, espaço de acolhimento a mulheres vítimas de violência ou constrangimento, junto com o protocolo Não é Não. Há previsão de salas nas estações Campo da Pólvora (dias de jogos), Pirajá e Rodoviária do metrô, em parceria entre governo da Bahia, prefeitura, Justiça, MP e Defensoria.",
+    "summary_en": "Fonte Nova Arena opened a \"Sala Lilás\" (Lilac Room), a support space for women facing violence or harassment, alongside the \"No Means No\" protocol. Similar rooms are planned at the Campo da Pólvora metro station (on match days), Pirajá and the old bus terminal, through a partnership of the Bahia state government, the city, the courts, prosecutors and the public defender's office.",
+    "why": "Cria um ponto de atendimento e encaminhamento de casos de violência contra a mulher no estádio e no trajeto de metrô dos torcedores.",
+    "why_en": "Sets up a point for handling and referring cases of violence against women at the stadium and along the fans' metro route.",
+    "category": "seguranca",
+    "level": "baixa",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "A Tarde",
+    "url": "https://atarde.com.br/esportes/copa-feminina-salvador-tera-sala-lilas-para-acolher-mulheres-no-metro-1411480",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-17T23:25:00Z"
+   }
+  },
+  {
    "id": "2026-12-01-pf-trajes-antibomba-vencidos",
    "data": {
     "title": "PF diz que trajes antibomba estão vencidos e pede verba para a Copa",
@@ -465,6 +505,29 @@
     "url": "https://wmais.com.br/wsports/selecoes-femininas-dos-estados-unidos-e-inglaterra-podem-escolher-ribeirao-como-sede-de-treinamento-para-a-copa-do-mundo-2027/",
     "date": "2026-11-27",
     "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-11-25-estadios-gramados-hibridos-fifa",
+   "data": {
+    "title": "Os oito estádios terão gramado híbrido, com parte do custo paga pela FIFA",
+    "title_en": "All eight stadiums will get hybrid turf, with FIFA covering part of the cost",
+    "summary": "A FIFA exige gramados híbridos nas oito arenas e vai financiar parte das obras. No Beira-Rio a adequação pode custar cerca de R$ 5 milhões; na Arena Castelão, cujas obras somam R$ 360 milhões, a licitação está prevista para 13 de janeiro de 2027.",
+    "summary_en": "FIFA requires hybrid natural-synthetic turf at all eight venues and will fund part of the work. The upgrade at Beira-Rio could cost about 5 million reais (roughly US$900,000); at Arena Castelão, where total works are budgeted at 360 million reais, bidding is scheduled for January 13, 2027.",
+    "why": "Cria obras com prazo nos estádios antes do torneio, com risco de atraso a acompanhar.",
+    "why_en": "Adds deadline-bound work at the stadiums before the tournament, with delay risk to watch.",
+    "category": "cidades",
+    "level": "baixa",
+    "cities": [
+     "Porto Alegre",
+     "Fortaleza",
+     "Belo Horizonte"
+    ],
+    "teams": [],
+    "source": "A Crítica de Campo Grande",
+    "url": "https://acritica.net/esportes/futebol/estadios-da-copa-feminina-de-2027-terao-gramados-hibridos-com-apoio-financeiro-da-fifa/",
+    "date": "2026-11-25",
+    "addedAt": "2026-12-17T23:25:00Z"
    }
   },
   {
@@ -578,6 +641,27 @@
    }
   },
   {
+   "id": "2026-07-30-bahia-comissao-seguranca-copa",
+   "data": {
+    "title": "Bahia cria comissão estadual de segurança para a Copa, com 15 grupos de trabalho",
+    "title_en": "Bahia sets up a state security commission for the World Cup with 15 working groups",
+    "summary": "Portaria da Secretaria da Segurança Pública da Bahia (SSP-BA) criou a Comissão SESP-COPA 2027, com 17 instituições, entre elas PM, Polícia Civil e Bombeiros. São 15 grupos de trabalho, como Inteligência, Mobilidade, Estádios e atendimento a públicos vulneráveis.",
+    "summary_en": "An order from Bahia's Public Security Department (SSP-BA) created the SESP-COPA 2027 Commission, made up of 17 agencies including the state Military Police, Civil Police and Fire Department. It has 15 working groups, among them Intelligence, Mobility, Stadiums and services for vulnerable groups.",
+    "why": "Define a estrutura que coordena o planejamento de segurança e defesa civil dos jogos em Salvador.",
+    "why_en": "Establishes the body that coordinates security and civil-defense planning for the matches in Salvador.",
+    "category": "seguranca",
+    "level": "baixa",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "A Tarde",
+    "url": "https://atarde.com.br/politica/bahia-cria-comissao-para-seguranca-da-copa-do-mundo-feminina-de-2027-1397077",
+    "date": "2026-07-30",
+    "addedAt": "2026-12-17T23:25:00Z"
+   }
+  },
+  {
    "id": "2026-06-02-lei-geral-copa-15421",
    "data": {
     "title": "Lei Geral da Copa Feminina entra em vigor",
@@ -622,15 +706,15 @@
   {
    "id": "2026-12-17-tarde",
    "data": {
-    "at": "2026-12-17T20:42:00Z",
-    "summary": "Motoristas de ônibus de Belo Horizonte rejeitaram a proposta salarial e mantêm a greve. Entraram também registros da PF sobre equipamentos vencidos e defesa contra drones; não apareceu protesto de rua ligado à Copa.",
-    "summary_en": "Belo Horizonte bus drivers rejected a pay offer and are staying on strike. Federal Police items on expired equipment and counter-drone defense were also added; no street protest linked to the World Cup was found.",
+    "at": "2026-12-17T23:25:00Z",
+    "summary": "A greve de ônibus em Belo Horizonte segue sem acordo, e a venda geral de ingressos abre em 21 de dezembro. Entraram ainda registros sobre segurança em Salvador e gramados dos estádios; não apareceu protesto de rua ligado à Copa.",
+    "summary_en": "The Belo Horizonte bus strike remains unresolved, and general ticket sales open December 21. Items on security in Salvador and stadium turf were also added; no street protest linked to the World Cup was found.",
     "top": [
      "2026-12-17-bh-motoristas-rejeitam-proposta",
-     "2026-12-01-pf-trajes-antibomba-vencidos",
+     "2026-12-17-venda-geral-ingressos-21-dezembro",
      "2026-12-16-prf-workshop-planejamento"
     ],
-    "added": 5
+    "added": 9
    }
   }
  ],
