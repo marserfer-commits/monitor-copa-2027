@@ -1,1 +1,58 @@
-{"radar": [], "radar_runs": []}
+{
+ "radar": [
+  {
+   "id": "2026-12-14-fila-falhas-pre-venda-ingressos",
+   "data": {
+    "title": "Fila longa e falhas no site marcam a pré-venda de ingressos",
+    "title_en": "Long queues and site glitches mark the ticket presale",
+    "summary": "Cerca de 30 publicações relatam fila virtual parada, contador que reinicia, bloqueio por verificação anti-robô, erro no pagamento e categorias indisponíveis na pré-venda exclusiva para clientes Visa. Outra parte dos usuários conta que conseguiu comprar, alguns após cerca de 2 horas de espera. Abertura, final e jogos em Itaquera aparecem como os mais disputados.",
+    "summary_en": "About 30 posts describe a stalled virtual queue, a countdown that keeps resetting, anti-bot blocks, payment errors and unavailable categories during the Visa-cardholder-only presale. Other users say they managed to buy, some after waiting about two hours. The opening match, the final and games at the São Paulo stadium in Itaquera appear to be the most sought after.",
+    "theme": "filas",
+    "city": "Nacional",
+    "place": "Site oficial de ingressos da FIFA",
+    "date": "2026-12-14",
+    "time": "10h",
+    "network": "X",
+    "reports": 30,
+    "status": "provavel",
+    "level": "baixa",
+    "check": "Dezenas de relatos independentes no X. A imprensa confirma a pré-venda Visa de 14 a 21/12 e filas de até 5 horas na fase de 1º/12, mas não noticiou falhas no dia 14.",
+    "check_en": "Dozens of independent posts on X. Press reports confirm the Visa presale from Dec 14 to 21 and queues of up to five hours in the Dec 1 phase, but did not report glitches on Dec 14.",
+    "url": "",
+    "addedAt": "2026-12-17T23:36:00Z"
+   }
+  },
+  {
+   "id": "2026-12-14-cambistas-revenda-redes",
+   "data": {
+    "title": "Cambistas oferecem ingressos da final pelas redes sociais",
+    "title_en": "Scalpers offer final tickets on social media",
+    "summary": "Há publicações oferecendo ingressos da final por WhatsApp e por mensagem direta, e outras de torcedores procurando cambistas, inclusive para a semifinal em São Paulo. A FIFA informa que o ingresso só valerá no aplicativo oficial, liberado no fim de abril de 2027, e pede que se evitem vendedores em redes sociais. Qualquer venda fora do site oficial é risco de golpe.",
+    "summary_en": "Some posts offer final tickets via WhatsApp and direct messages, and others come from fans looking for scalpers, including for the semifinal in São Paulo. FIFA says tickets will only be valid in the official app, released in late April 2027, and urges fans to avoid sellers on social media. Any sale outside the official site carries a high risk of fraud.",
+    "theme": "golpes",
+    "city": "Nacional",
+    "place": "Redes sociais",
+    "date": "2026-12-14",
+    "time": "",
+    "network": "X",
+    "reports": 7,
+    "status": "provavel",
+    "level": "media",
+    "check": "Sete publicações de contas diferentes. A orientação da FIFA sobre o ingresso digital e os vendedores em redes sociais foi confirmada na imprensa.",
+    "check_en": "Seven posts from different accounts. FIFA's guidance on digital tickets and social media sellers was confirmed in press reports.",
+    "url": "",
+    "addedAt": "2026-12-17T23:36:00Z"
+   }
+  }
+ ],
+ "radar_runs": [
+  {
+   "id": "2026-12-17",
+   "data": {
+    "at": "2026-12-17T23:36:00Z",
+    "summary": "Primeira coleta, no X: muitos relatos de fila longa e falhas no site na pré-venda de ingressos, ao lado de quem conseguiu comprar. Há cambistas oferecendo ingressos da final pelas redes, fora do canal oficial.",
+    "summary_en": "First collection, on X: many posts about long queues and site glitches in the ticket presale, alongside fans who managed to buy. Scalpers are offering final tickets on social media, outside the official channel."
+   }
+  }
+ ]
+}
