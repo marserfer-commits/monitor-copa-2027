@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-17-bh-motoristas-rejeitam-proposta",
+   "data": {
+    "title": "Motoristas de ônibus de Belo Horizonte rejeitam proposta e mantêm greve",
+    "title_en": "Belo Horizonte bus drivers reject offer and keep strike going",
+    "summary": "A assembleia de 17 de dezembro recusou o reajuste de 5,6% e o vale-alimentação de R$ 1.100 negociados na Justiça do Trabalho. A paralisação continua em 18 de dezembro, dia de nova audiência. Pela manhã, motoristas de duas empresas já haviam parado.",
+    "summary_en": "At a December 17 meeting, drivers turned down the 5.6% raise and R$1,100 monthly meal allowance negotiated in labor court. The strike continues on December 18, when a new hearing is scheduled. Drivers at two companies had already walked out that morning.",
+    "why": "O impasse mantém incerto o transporte por ônibus em uma cidade-sede, item básico do plano de mobilidade dos jogos.",
+    "why_en": "The standoff leaves bus service uncertain in a host city, a basic part of match-day transportation planning.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte"
+    ],
+    "teams": [],
+    "source": "Estado de Minas",
+    "url": "https://www.em.com.br/gerais/2026/12/7556221-motoristas-rejeitam-proposta-e-mantem-greve-em-bh.html",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T20:42:00Z"
+   }
+  },
+  {
    "id": "2026-12-16-fifa-adia-premiacao-2027",
    "data": {
     "title": "FIFA confirma adiamento da decisão sobre a premiação da Copa Feminina",
@@ -189,6 +210,27 @@
    }
   },
   {
+   "id": "2026-12-11-salvador-protesto-rodoviarios",
+   "data": {
+    "title": "Protesto de rodoviários deixa Salvador sem ônibus no início da manhã",
+    "title_en": "Bus workers’ protest leaves Salvador without buses in the early morning",
+    "summary": "Ônibus convencionais e BRT não saíram das garagens no começo do dia 11 de dezembro. O sindicato protestou contra a retirada de cobradores aos domingos e, a partir de 19 de dezembro, também aos sábados e feriados. A prefeitura afirma que ninguém será demitido.",
+    "summary_en": "Regular and BRT (bus rapid transit) buses did not leave their garages early on December 11. The union was protesting the removal of fare collectors on Sundays and, starting December 19, on Saturdays and holidays too. The city says no one will be laid off.",
+    "why": "Mostra que uma disputa trabalhista pode interromper o transporte de uma cidade-sede logo no início do dia.",
+    "why_en": "It shows that a labor dispute can halt transit in a host city right at the start of the day.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "Via Trolebus",
+    "url": "https://viatrolebus.com.br/2026/12/greve-salvador-amanhece-sem-onibus-apos-protesto/",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-17T20:42:00Z"
+   }
+  },
+  {
    "id": "2026-12-11-brasilia-sete-partidas",
    "data": {
     "title": "Brasília recebe sete partidas, com Brasil e Estados Unidos na primeira fase",
@@ -306,6 +348,27 @@
    }
   },
   {
+   "id": "2026-12-05-pf-simulado-antidrones-brasilia",
+   "data": {
+    "title": "PF marca simulado antidrones no Mané Garrincha para testar modelo da Copa",
+    "title_en": "Federal Police schedule counter-drone drill at Mané Garrincha to test World Cup model",
+    "summary": "O exercício foi marcado para 6 de dezembro, na final da Copa do Brasil, com restrição a drones das 13h às 19h. Participariam órgãos como GSI, Abin, Anac, FAB e as polícias do Distrito Federal. O comunicado é anterior ao teste e não traz resultados.",
+    "summary_en": "The drill was set for December 6, during the Copa do Brasil final, with drone flights restricted from 1 p.m. to 7 p.m. Participants were to include the presidential security office (GSI), the intelligence agency (Abin), the civil aviation agency (Anac), the Air Force and Federal District police. The notice predates the drill and gives no results.",
+    "why": "O modelo de centro integrado testado deve ser repetido nas cidades-sede do torneio.",
+    "why_en": "The integrated center model being tested is meant to be replicated in the tournament’s host cities.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Brasília"
+    ],
+    "teams": [],
+    "source": "Polícia Federal",
+    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-realiza-simulado-de-protecao-antidrones-para-a-copa-do-mundo-feminina-fifa-2027",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-17T20:42:00Z"
+   }
+  },
+  {
    "id": "2026-12-04-mgi-ciberseguranca-copa",
    "data": {
     "title": "Ministério da Gestão assume a segurança digital da organização da Copa",
@@ -322,6 +385,25 @@
     "url": "https://www.gov.br/gestao/pt-br/canais_atendimento/copy_of_imprensa/radio-mgi-1/copa-do-mundo-feminina-tera-ciberseguranca-e-logistica-para-testes-antidoping-coordenados-pelo-mgi",
     "date": "2026-12-04",
     "addedAt": "2026-12-16T20:41:44Z"
+   }
+  },
+  {
+   "id": "2026-12-01-pf-trajes-antibomba-vencidos",
+   "data": {
+    "title": "PF diz que trajes antibomba estão vencidos e pede verba para a Copa",
+    "title_en": "Federal Police say bomb suits have expired and request World Cup funding",
+    "summary": "Em ofício à Casa Civil, a corporação pediu R$ 127,95 milhões ainda em 2026 e R$ 132,71 milhões para 2027. Parte do dinheiro compraria 11 equipamentos antidrone. O documento também aponta falta de detectores químicos e radiológicos.",
+    "summary_en": "In a letter to the president’s chief of staff’s office (Casa Civil), the agency requested R$127.95 million still in 2026 and R$132.71 million for 2027. Part of the money would buy 11 counter-drone systems. The letter also cites a shortage of chemical and radiological detectors.",
+    "why": "A própria PF afirma que a validade expirada dos trajes inviabiliza a atuação da equipe antibomba.",
+    "why_en": "The Federal Police themselves say the expired suits make it unfeasible for the bomb squad to operate.",
+    "category": "seguranca",
+    "level": "alta",
+    "cities": [],
+    "teams": [],
+    "source": "Metrópoles",
+    "url": "https://www.metropoles.com/brasil/pf-aponta-vencimento-de-trajes-antibomba-e-pede-verba-para-copa-de-2027",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-17T20:42:00Z"
    }
   },
   {
@@ -513,21 +595,42 @@
     "date": "2026-06-02",
     "addedAt": "2026-12-16T19:00:00Z"
    }
+  },
+  {
+   "id": "2026-05-27-itu-visita-eua",
+   "data": {
+    "title": "Itu recebeu representantes da seleção dos EUA em visita a centro de treinamento",
+    "title_en": "Itu hosted U.S. team representatives for a training site visit",
+    "summary": "A visita ao Estádio Novelli Júnior ocorreu em 26 de maio, segundo a prefeitura. A cidade paulista tem três opções de hospedagem e treino no catálogo preliminar da FIFA. O texto não indica escolha de base.",
+    "summary_en": "The visit to Novelli Júnior Stadium took place on May 26, according to the city government. The São Paulo state city has three lodging and training options in FIFA’s preliminary catalog. The notice does not indicate that a base has been chosen.",
+    "why": "Acrescenta Itu às cidades que já receberam visitas técnicas de seleções, sem definir onde haverá demanda de segurança.",
+    "why_en": "It adds Itu to the cities that have hosted team site visits, without settling where security will be needed.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [
+     "eua"
+    ],
+    "source": "Prefeitura de Itu",
+    "url": "https://itu.sp.gov.br/representantes-da-selecao-feminina-dos-eua-visitam-itu-e-conhecem-estruturas-para-a-copa-do-mundo-2027/",
+    "date": "2026-05-27",
+    "addedAt": "2026-12-17T20:42:00Z"
+   }
   }
  ],
  "runs": [
   {
-   "id": "2026-12-17-manha",
+   "id": "2026-12-17-tarde",
    "data": {
-    "at": "2026-12-17T09:42:00Z",
-    "summary": "A Copa passou de 1 milhão de ingressos vendidos, e a FIFA adiou a decisão sobre a premiação. Não apareceu protesto de rua ligado ao torneio, mas há disputas trabalhistas no transporte de Belo Horizonte e da região de Salvador.",
-    "summary_en": "The World Cup topped 1 million tickets sold, and FIFA delayed its prize money decision. No street protest linked to the tournament was found, but there are transit labor disputes in Belo Horizonte and the Salvador area.",
+    "at": "2026-12-17T20:42:00Z",
+    "summary": "Motoristas de ônibus de Belo Horizonte rejeitaram a proposta salarial e mantêm a greve. Entraram também registros da PF sobre equipamentos vencidos e defesa contra drones; não apareceu protesto de rua ligado à Copa.",
+    "summary_en": "Belo Horizonte bus drivers rejected a pay offer and are staying on strike. Federal Police items on expired equipment and counter-drone defense were also added; no street protest linked to the World Cup was found.",
     "top": [
-     "2026-12-16-um-milhao-ingressos",
-     "2026-12-16-prf-workshop-planejamento",
-     "2026-12-16-bh-acordo-greve-onibus"
+     "2026-12-17-bh-motoristas-rejeitam-proposta",
+     "2026-12-01-pf-trajes-antibomba-vencidos",
+     "2026-12-16-prf-workshop-planejamento"
     ],
-    "added": 3
+    "added": 5
    }
   }
  ],
