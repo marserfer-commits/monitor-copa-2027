@@ -320,6 +320,34 @@
    }
   },
   {
+   "id": "2026-12-09-protocolo-nacional-mulheres-estadios",
+   "data": {
+    "title": "Governo prepara protocolo nacional de proteção às mulheres nos estádios da Copa",
+    "title_en": "Federal government drafts national protocol to protect women at World Cup stadiums",
+    "summary": "O Ministério do Esporte elaborou uma proposta de protocolo contra a violência às mulheres nos estádios, inspirada na Sala Lilás do Mineirão, com coordenação da secretaria federal da Copa. O MP de Minas contribuiu com nota técnica. A proposta será enviada ao Conselho Nacional de Justiça e valerá primeiro nos oito estádios do torneio.",
+    "summary_en": "The Ministry of Sports drafted a protocol against violence toward women at stadiums, modeled on the \"Lilac Room\" support space at Belo Horizonte's Mineirão and coordinated by the federal World Cup office. Minas Gerais state prosecutors contributed a technical note. The draft will go to the National Council of Justice and apply first at the tournament's eight stadiums.",
+    "why": "Define como casos de assédio e violência serão atendidos dentro dos estádios, o que afeta os fluxos das equipes de segurança nos jogos.",
+    "why_en": "It sets how harassment and violence cases will be handled inside stadiums, which affects security teams' procedures at matches.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte",
+     "Brasília",
+     "Fortaleza",
+     "Porto Alegre",
+     "Recife",
+     "Rio de Janeiro",
+     "Salvador",
+     "São Paulo"
+    ],
+    "teams": [],
+    "source": "MPMG",
+    "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/mpmg-contribui-para-a-construcao-do-protocolo-nacional-de-protecao-as-mulheres-nos-estadios-da-copa-feminina-de-2027.shtml",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-17T23:46:00Z"
+   }
+  },
+  {
    "id": "2026-12-09-sorteio-planejamento-integrado",
    "data": {
     "title": "Governo, FIFA e Prefeitura do Rio apresentam operação integrada do sorteio",
@@ -661,6 +689,27 @@
     "url": "https://br.usembassy.gov/travel-advisory-brazil-august-2026/",
     "date": "2026-08-31",
     "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-08-16-onibus-rio-pacto-assedio",
+   "data": {
+    "title": "Ônibus do Rio aderem a pacto contra assédio e capacitam rodoviários",
+    "title_en": "Rio buses join anti-harassment pact and train drivers",
+    "summary": "O MP do Rio, o sindicato das empresas de ônibus e a Secretaria de Estado da Mulher levaram o pacto \"Ninguém Se Cala\" ao transporte da capital. A parceria prevê capacitar mais de 18 mil rodoviários, campanhas em veículos e terminais e o selo \"Assédio aqui não embarca!\" nos para-brisas.",
+    "summary_en": "Rio state prosecutors, the bus companies' association and the state Women's Secretariat extended the \"No One Stays Silent\" pact to the city's bus system. The partnership plans to train more than 18,000 transit workers, run campaigns in buses and terminals and place a \"Harassment doesn't ride here\" sticker on windshields.",
+    "why": "A ação não foi criada para a Copa, mas estará em vigor no transporte usado por torcedores no Rio, sede da abertura e da final.",
+    "why_en": "The program was not created for the World Cup, but it will be in place on the transit fans use in Rio, which hosts the opening match and the final.",
+    "category": "cidades",
+    "level": "baixa",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "MPRJ",
+    "url": "https://www.mprj.mp.br/web/guest/visualizar?noticiaId=234002",
+    "date": "2026-08-16",
+    "addedAt": "2026-12-17T23:46:00Z"
    }
   },
   {
