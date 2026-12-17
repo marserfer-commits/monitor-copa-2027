@@ -64,20 +64,22 @@
    "data": {
     "title": "Copa passa de 1 milhão de ingressos vendidos, e abertura e final se esgotam nesta fase",
     "title_en": "World Cup tops 1 million tickets sold as opener and final sell out in this phase",
-    "summary": "A marca foi atingida em 14 de dezembro, cerca de nove horas após o início da segunda fase. Os compradores vêm principalmente de Brasil, Estados Unidos, Reino Unido, México e França. A venda ao público em geral começa em 21 de dezembro, às 10h.",
-    "summary_en": "The mark was reached on December 14, about nine hours after the second sales phase opened. Buyers come mainly from Brazil, the United States, the United Kingdom, Mexico and France. Sales to the general public open December 21 at 10 a.m. Brasília time.",
+    "summary": "A marca foi atingida em 14 de dezembro, cerca de nove horas após o início da segunda fase, e a Copa pode ter o maior público da história do torneio. Os compradores vêm principalmente de Brasil, Estados Unidos, Reino Unido, México e França. Os jogos mais procurados foram as quartas de final no Rio, as oitavas em Fortaleza, a final no Rio, as quartas em Belo Horizonte e a semifinal no Rio. A venda ao público em geral começa em 21 de dezembro, às 10h.",
+    "summary_en": "The mark was reached on December 14, about nine hours after the second sales phase opened, and the tournament could draw the largest crowds in its history. Buyers come mainly from Brazil, the United States, the United Kingdom, Mexico and France. The most requested matches were the quarterfinal in Rio, the round of 16 in Fortaleza, the final in Rio, the quarterfinal in Belo Horizonte and the semifinal in Rio. Sales to the general public open December 21 at 10 a.m. Brasília time.",
     "why": "O volume e a origem dos compradores ajudam a dimensionar o público estrangeiro, com destaque para o americano, e o policiamento nos jogos mais procurados.",
     "why_en": "The volume and origin of buyers help gauge the size of the foreign crowd, Americans in particular, and policing needs at the most sought-after matches.",
     "category": "organizacao",
     "level": "media",
     "cities": [
-     "Rio de Janeiro"
+     "Rio de Janeiro",
+     "Fortaleza",
+     "Belo Horizonte"
     ],
     "teams": [
      "eua",
      "brasil"
     ],
-    "source": "Secom, Governo Federal",
+    "source": "Secom, Governo Federal; ge",
     "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/copa-do-mundo-feminina-no-brasil-alcanca-1-milhao-de-ingressos-vendidos",
     "date": "2026-12-16",
     "addedAt": "2026-12-17T09:42:00Z"
