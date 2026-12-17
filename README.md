@@ -1,1 +1,10 @@
-# monitor-copa-2027
+# Monitor da Copa do Mundo Feminina 2027
+
+Painel de notícias sobre segurança e organização do torneio no Brasil, em português e inglês.
+
+Projeto independente, sem vínculo com a FIFA, federações ou órgãos públicos.
+
+- `index.html`: a página
+- `data.json`: as notícias, atualizadas duas vezes por dia
+- `atualizar.py`: gera o `data.json`
+- `fonts/`: letras Barlow e Barlow Condensed (licença em `fonts/LICENSE.txt`)

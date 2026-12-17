@@ -1,0 +1,686 @@
+{
+ "news": [
+  {
+   "id": "2026-12-16-fifa-adia-premiacao-2027",
+   "data": {
+    "title": "FIFA confirma adiamento da decisão sobre a premiação da Copa Feminina",
+    "title_en": "FIFA confirms delay in Women's World Cup prize money decision",
+    "summary": "O tema estava na pauta do Conselho de 16 de dezembro, no Catar. Um porta-voz disse que a entidade segue em conversa com as partes interessadas e divulgará os detalhes depois, sem informar data. A proposta em discussão é de US$ 220 milhões.",
+    "summary_en": "The item was on the agenda for the December 16 Council meeting in Qatar. A spokesperson said FIFA is still talking with stakeholders and will share details later, without giving a date. The proposal under discussion is US$220 million.",
+    "why": "O impasse criticado por atletas segue aberto, e o tema continua como possível motivo de manifestações até uma definição.",
+    "why_en": "The standoff criticized by players remains open, so the issue stays a possible trigger for demonstrations until it is settled.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [],
+    "teams": [],
+    "source": "Farol da Bahia",
+    "url": "https://www.faroldabahia.com.br/noticia/fifa-deixa-para-2027-decisao-sobre-premiacao-da-copa-do-mundo-feminina-no-brasil",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-17T09:42:00Z"
+   }
+  },
+  {
+   "id": "2026-12-16-um-milhao-ingressos",
+   "data": {
+    "title": "Copa passa de 1 milhão de ingressos vendidos, e abertura e final se esgotam nesta fase",
+    "title_en": "World Cup tops 1 million tickets sold as opener and final sell out in this phase",
+    "summary": "A marca foi atingida em 14 de dezembro, cerca de nove horas após o início da segunda fase. Os compradores vêm principalmente de Brasil, Estados Unidos, Reino Unido, México e França. A venda ao público em geral começa em 21 de dezembro, às 10h.",
+    "summary_en": "The mark was reached on December 14, about nine hours after the second sales phase opened. Buyers come mainly from Brazil, the United States, the United Kingdom, Mexico and France. Sales to the general public open December 21 at 10 a.m. Brasília time.",
+    "why": "O volume e a origem dos compradores ajudam a dimensionar o público estrangeiro, com destaque para o americano, e o policiamento nos jogos mais procurados.",
+    "why_en": "The volume and origin of buyers help gauge the size of the foreign crowd, Americans in particular, and policing needs at the most sought-after matches.",
+    "category": "organizacao",
+    "level": "media",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [
+     "eua",
+     "brasil"
+    ],
+    "source": "Secom, Governo Federal",
+    "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/copa-do-mundo-feminina-no-brasil-alcanca-1-milhao-de-ingressos-vendidos",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-17T09:42:00Z"
+   }
+  },
+  {
+   "id": "2026-12-16-bh-acordo-greve-onibus",
+   "data": {
+    "title": "Sindicato e empresas de ônibus de BH fecham acordo, que ainda vai a votação",
+    "title_en": "Belo Horizonte bus union and companies reach a deal that workers still must vote on",
+    "summary": "O acordo prevê reajuste de 5,6% e vale-alimentação de R$ 1.100. A greve começou sem aviso prévio em 11 de dezembro e foi suspensa, mas um grupo dissidente parou ônibus nos dias 14 e 15. Há nova audiência marcada para 18 de dezembro.",
+    "summary_en": "The deal includes a 5.6% raise and a R$1,100 meal allowance. The strike began without notice on December 11 and was suspended, but a breakaway group halted buses on December 14 and 15. Another hearing is set for December 18.",
+    "why": "A paralisação não tem ligação com a Copa, mas mostra que o transporte de uma cidade-sede pode parar sem aviso e fora do controle do sindicato.",
+    "why_en": "The walkout is not tied to the World Cup, but it shows that transit in a host city can stop without notice and outside the union's control.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte"
+    ],
+    "teams": [],
+    "source": "O Tempo",
+    "url": "https://www.otempo.com.br/cidades/2026/12/16/sindicato-e-empresas-de-onibus-fecham-acordo-sobre-reajuste-salarial-apos-dias-de-greve-em-bh",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:41:44Z"
+   }
+  },
+  {
+   "id": "2026-12-16-prf-workshop-planejamento",
+   "data": {
+    "title": "PRF reúne cidades-sede no Rio para planejar escoltas e operação na Copa",
+    "title_en": "Federal Highway Police gathers host cities in Rio to plan escorts and World Cup operations",
+    "summary": "Workshop em 14 e 15 de dezembro discutiu o uso do motociclismo policial, uma Central Conjunta de Escoltas e o apoio logístico. FIFA e CET-Rio participaram.",
+    "summary_en": "The December 14–15 workshop covered police motorcycle units, a Joint Escort Center and logistics support. FIFA and Rio's traffic agency took part.",
+    "why": "Indica como deve ser a coordenação das escoltas de delegações e o papel da PRF nas oito sedes.",
+    "why_en": "Points to how team escorts will be coordinated and to the agency's role across the eight host cities.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "Portal Rondônia de Notícia, com informações da PRF",
+    "url": "https://www.portalrondoniadenoticias.com/2026/12/prf-realiza-workshop-de-planejamento.html",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-12-15-bahia-treinamento-antidrone",
+   "data": {
+    "title": "Bahia treina policiais para operar sistema antidrone que será usado na Copa",
+    "title_en": "Bahia trains police to run counter-drone system planned for the World Cup",
+    "summary": "O treinamento começou em 14 de dezembro, em Salvador, com policiais civis e militares e a Casa Militar. O equipamento EnforAir 2, doado pelo governo federal, localiza o drone e o operador e pode forçar um pouso seguro.",
+    "summary_en": "Training began December 14 in Salvador with civil and military police and the governor's military staff. The EnforAir 2 system, donated by the federal government, locates both drone and operator and can force a safe landing.",
+    "why": "Dá a Salvador capacidade própria de proteção do espaço aéreo, que também será usada em festas populares antes do torneio.",
+    "why_en": "It gives Salvador its own airspace protection capability, which will also be used at street festivals before the tournament.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "Farol da Bahia",
+    "url": "https://www.faroldabahia.com.br/noticia/copa-do-mundo-feminina-bahia-treina-policiais-para-operar-tecnologia-capaz-de-identificar-e-neutralizar-drones",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-16T20:41:44Z"
+   }
+  },
+  {
+   "id": "2026-12-15-fifa-pode-adiar-premiacao",
+   "data": {
+    "title": "FIFA pode adiar para 2027 a decisão sobre a premiação",
+    "title_en": "FIFA may push the prize money decision into 2027",
+    "summary": "Fontes ouvidas pelo The Athletic dizem que o Conselho de 16 de dezembro não fecharia o valor. A FIFA não havia comentado.",
+    "summary_en": "Sources told The Athletic that the December 16 Council meeting would not settle the figure. FIFA had not commented.",
+    "why": "O adiamento prolonga a disputa com as atletas e mantém o tema em pauta nos meses antes do torneio.",
+    "why_en": "A delay prolongs the dispute with players and keeps the issue alive in the months before the tournament.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [],
+    "teams": [],
+    "source": "Sweden Herald, citando The Athletic",
+    "url": "https://swedenherald.com/article/fifa-may-postpone-decision-on-womens-prize-money",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-12-14-salvador-rodoviarios-possivel-greve",
+   "data": {
+    "title": "Rodoviários da região de Salvador podem entrar em greve a partir de 24 de dezembro",
+    "title_en": "Bus workers in the Salvador area may strike starting December 24",
+    "summary": "A paralisação por tempo indeterminado depende de assembleias que começam em 18 de dezembro e atingiria a região metropolitana e cidades do interior. O impasse é sobre a escala 5x2. Na capital, um dirigente sindical diz que a greve é uma possibilidade.",
+    "summary_en": "The open-ended walkout depends on union votes that begin December 18 and would affect the metropolitan area and cities in the interior of Bahia state. The dispute is over a five-days-on, two-days-off schedule. In Salvador itself, a union official says a strike is possible.",
+    "why": "Não tem ligação com a Copa, mas indica um conflito trabalhista a acompanhar no transporte de uma cidade-sede.",
+    "why_en": "It is not tied to the World Cup, but it flags a labor dispute to watch in a host city's transit system.",
+    "category": "protestos",
+    "level": "baixa",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "Aratu On",
+    "url": "https://aratuon.com.br/transito-transporte/rodoviarios-da-regiao-metropolitana-e-do-interior-da-bahia-podem-fazer-greve-na-proxima-semana-saiba-quando/",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-17T09:42:00Z"
+   }
+  },
+  {
+   "id": "2026-12-14-pf-drones-sorteio-rio",
+   "data": {
+    "title": "PF detecta 19 drones durante o sorteio da Copa no Rio e apreende um",
+    "title_en": "Federal Police detect 19 drones during the World Cup draw in Rio and seize one",
+    "summary": "Dez drones estavam na zona de restrição de voo em torno do MAM, em 11 de dezembro, e cinco desconhecidos foram neutralizados. Cinco pilotos foram abordados, nenhum com voo autorizado. Os dados são preliminares.",
+    "summary_en": "Ten drones were inside the no-fly zone around the Museum of Modern Art on December 11, and five unknown ones were neutralized. Five pilots were approached, none with an authorized flight. The figures are preliminary.",
+    "why": "O modelo conjunto testado no sorteio deve ser repetido nas cidades-sede, e o número de voos irregulares indica a demanda esperada.",
+    "why_en": "The joint model tested at the draw is due to be repeated in the host cities, and the number of unauthorized flights gives a sense of the workload.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "Enfoque MS, com informações da Agência Gov e da PF",
+    "url": "https://enfoquems.com.br/policia-federal-barra-drones-irregulares-no-sorteio-da-copa-feminina-no-rio-de-janeiro",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-16T20:41:44Z"
+   }
+  },
+  {
+   "id": "2026-12-14-sao-jose-dos-campos-visita-eua",
+   "data": {
+    "title": "São José dos Campos é opção de base e já recebeu visita técnica dos Estados Unidos",
+    "title_en": "São José dos Campos is a base camp option and has hosted a U.S. technical visit",
+    "summary": "Segundo o portal local, representantes americanos visitaram o estádio Martins Pereira no primeiro semestre. O local está no catálogo da FIFA, mas não há escolha confirmada; a ligação com os EUA é projeção do próprio portal.",
+    "summary_en": "According to the local outlet, U.S. representatives visited Martins Pereira stadium in the first half of the year. The site is in FIFA's catalog, but no choice is confirmed; linking it to the U.S. team is the outlet's own projection.",
+    "why": "Acrescenta uma segunda cidade paulista, além de Ribeirão Preto, entre as visitadas pela equipe na busca por base.",
+    "why_en": "It adds a second city in São Paulo state, after Ribeirão Preto, to those the team has reportedly visited while scouting a base.",
+    "category": "organizacao",
+    "level": "media",
+    "cities": [],
+    "teams": [
+     "eua"
+    ],
+    "source": "SP Rio+",
+    "url": "https://spriomais.com.br/2026/12/14/eua-inglaterra-e-mais-por-que-sjc-e-um-destino-potencial-para-4-selecoes-na-copa-feminina/",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-16T20:41:44Z"
+   }
+  },
+  {
+   "id": "2026-12-11-brasilia-sete-partidas",
+   "data": {
+    "title": "Brasília recebe sete partidas, com Brasil e Estados Unidos na primeira fase",
+    "title_en": "Brasília to host seven matches, including Brazil and the United States in the group stage",
+    "summary": "O Brasil joga no Mané Garrincha em 4 de julho, às 19h. Suécia e Estados Unidos se enfrentam ali em 8 de julho, às 21h.",
+    "summary_en": "Brazil plays at Mané Garrincha on July 4 at 7 p.m. Sweden and the United States meet there on July 8 at 9 p.m.",
+    "why": "Concentra dois jogos de grande visibilidade em cinco dias na capital federal.",
+    "why_en": "It puts two high-profile matches in the federal capital within five days.",
+    "category": "cidades",
+    "level": "baixa",
+    "cities": [
+     "Brasília"
+    ],
+    "teams": [
+     "brasil",
+     "eua"
+    ],
+    "source": "Distrito do Esporte",
+    "url": "https://distritodoesporte.com/brasilia-jogos-copa-do-mundo-feminina-2027-grupos/",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-12-11-grupo-h-eua-sedes",
+   "data": {
+    "title": "Estados Unidos jogam em Porto Alegre, São Paulo e Brasília na primeira fase",
+    "title_en": "United States to play group matches in Porto Alegre, São Paulo and Brasília",
+    "summary": "A equipe enfrenta Filipinas em 28 de junho, Irlanda em 4 de julho e Suécia em 8 de julho. Se for primeira do grupo, joga as oitavas em Brasília; se for segunda, em Salvador.",
+    "summary_en": "The team faces the Philippines on June 28, Ireland on July 4 and Sweden on July 8. It plays the round of 16 in Brasília if it wins the group, or in Salvador if it finishes second.",
+    "why": "São três cidades em 11 dias. O jogo em São Paulo cai no Dia da Independência americana, data que pode atrair mais público e atenção.",
+    "why_en": "That is three cities in 11 days. The São Paulo match falls on U.S. Independence Day, which may draw larger crowds and more attention.",
+    "category": "organizacao",
+    "level": "media",
+    "cities": [
+     "Porto Alegre",
+     "São Paulo",
+     "Brasília"
+    ],
+    "teams": [
+     "eua"
+    ],
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/uswnt-2027-world-cup-schedule-full-list-matches-stadium-locations",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-12-11-premiacao-fifa-criticas-atletas",
+   "data": {
+    "title": "Jogadoras criticam premiação proposta pela FIFA para o Mundial",
+    "title_en": "Players criticize FIFA's proposed prize money for the tournament",
+    "summary": "A proposta é de US$ 220 milhões, contra US$ 511 milhões no masculino. Parte das atletas defende US$ 450 milhões. A decisão estava prevista para o Conselho da FIFA de 16 de dezembro.",
+    "summary_en": "The proposal is US$220 million, against US$511 million for the men. Some players want US$450 million. A decision was expected at the December 16 FIFA Council meeting.",
+    "why": "Não há ameaça de greve na reportagem, mas o impasse pode motivar atos simbólicos de atletas e torcedores.",
+    "why_en": "The story reports no strike threat, but the standoff could prompt symbolic protests by players and fans.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [],
+    "teams": [],
+    "source": "Times Brasil",
+    "url": "https://timesbrasil.com.br/esportes/atletas-protestam-contra-premiacao-na-copa-do-mundo-feminina/",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-12-09-sorteio-planejamento-integrado",
+   "data": {
+    "title": "Governo, FIFA e Prefeitura do Rio apresentam operação integrada do sorteio",
+    "title_en": "Federal government, FIFA and Rio City Hall present joint operation for the draw",
+    "summary": "PF, PRF, GSI, Defesa, Saúde e Anatel atuaram no planejamento do evento no MAM, com mudanças no trânsito e estrutura médica. Eram esperados mais de 900 convidados.",
+    "summary_en": "Federal Police, Highway Police, the presidential security office, Defense, Health and the telecom regulator joined the planning, with traffic changes and medical support. More than 900 guests were expected.",
+    "why": "Foi um ensaio da integração entre órgãos federais, estaduais e municipais antes do torneio.",
+    "why_en": "It was a rehearsal for coordination between federal, state and city agencies ahead of the tournament.",
+    "category": "seguranca",
+    "level": "baixa",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "Secom, Governo Federal",
+    "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/planejamento-integrado-para-sorteio-da-copa-do-mundo-feminina-2027-e-apresentado-pelo-governo-federal-fifa-e-prefeitura-do-rio",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-12-08-senasp-antidrones-plano-integrado",
+   "data": {
+    "title": "Senasp busca verba para oito sistemas antidrones em cada cidade-sede",
+    "title_en": "Public security secretariat seeks funding for eight counter-drone systems per host city",
+    "summary": "A secretaria também prepara um Plano de Atuação Integrada das forças federais e já capacitou 3.570 profissionais em proteção à mulher turista.",
+    "summary_en": "The federal secretariat is also drafting an Integrated Action Plan and has trained 3,570 professionals in protecting women tourists.",
+    "why": "A verba dos antidrones ainda não estava garantida, e isso afeta a proteção do espaço aéreo dos estádios.",
+    "why_en": "Counter-drone funding was not yet secured, which affects airspace protection at the stadiums.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte",
+     "Brasília",
+     "Fortaleza",
+     "Porto Alegre",
+     "Recife",
+     "Rio de Janeiro",
+     "Salvador",
+     "São Paulo"
+    ],
+    "teams": [],
+    "source": "Secom, Governo Federal",
+    "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/para-reforcar-a-seguranca-na-copa-do-mundo-feminina-de-2027-governo-federal-investe-em-acoes-integradas-e-tecnologia",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-12-04-mgi-ciberseguranca-copa",
+   "data": {
+    "title": "Ministério da Gestão assume a segurança digital da organização da Copa",
+    "title_en": "Brazil's Management Ministry takes on digital security for World Cup operations",
+    "summary": "O trabalho inclui avaliar riscos em redes sem fio, orientar equipes locais e prevenir ataques que roubem senhas ou dados pessoais. A pasta também apoiará o envio dos testes antidoping pelos Correios.",
+    "summary_en": "The work includes assessing wireless network risks, guiding local teams and preventing attacks that steal passwords or personal data. The ministry will also support shipping of anti-doping tests through the postal service.",
+    "why": "Define um responsável federal pela proteção das redes e dados usados na organização do evento.",
+    "why_en": "It names a federal lead for protecting the networks and data used to organize the event.",
+    "category": "seguranca",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "Ministério da Gestão e da Inovação",
+    "url": "https://www.gov.br/gestao/pt-br/canais_atendimento/copy_of_imprensa/radio-mgi-1/copa-do-mundo-feminina-tera-ciberseguranca-e-logistica-para-testes-antidoping-coordenados-pelo-mgi",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-16T20:41:44Z"
+   }
+  },
+  {
+   "id": "2026-12-01-sspds-fortaleza-planejamento",
+   "data": {
+    "title": "Forças de segurança do Ceará iniciam planejamento dos jogos em Fortaleza",
+    "title_en": "Ceará security forces begin planning for matches in Fortaleza",
+    "summary": "A Secretaria da Segurança do Ceará sediou reunião com o GSI da Presidência e órgãos estaduais para preparar o plano de ação da Copa.",
+    "summary_en": "The state security secretariat hosted a meeting with the presidential security office and state agencies to prepare the World Cup action plan.",
+    "why": "Mostra o estágio do planejamento em Fortaleza e a participação federal.",
+    "why_en": "Shows where planning stands in Fortaleza and the extent of federal involvement.",
+    "category": "seguranca",
+    "level": "baixa",
+    "cities": [
+     "Fortaleza"
+    ],
+    "teams": [],
+    "source": "SSPDS, Governo do Ceará",
+    "url": "https://www.ce.gov.br/sspds/2026/12/01/copa-do-mundo-feminina-da-fifa-2027-sspds-promove-reuniao-de-planejamento-para-jogos-em-fortaleza/",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-11-30-orcamento-esporte-110-milhoes",
+   "data": {
+    "title": "Proposta de Orçamento para 2027 prevê R$ 110 milhões para a Copa Feminina",
+    "title_en": "Draft 2027 budget sets aside R$110 million for the Women's World Cup",
+    "summary": "O valor está no relatório setorial do Esporte, que ainda dependia de análise na Comissão Mista de Orçamento.",
+    "summary_en": "The figure is in the sports section report, which still had to be reviewed by the joint budget committee.",
+    "why": "É uma previsão, sem aprovação final na data da reportagem. Atrasos podem pressionar contratações.",
+    "why_en": "It was a forecast without final approval when the story ran. Delays could put pressure on contracting.",
+    "category": "governo",
+    "level": "media",
+    "cities": [],
+    "teams": [],
+    "source": "A Crítica",
+    "url": "https://acritica.net/esportes/relatorio-preve-r-28-bilhoes-para-o-ministerio-do-esporte-em-2027/",
+    "date": "2026-11-30",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-11-27-ribeirao-preto-visita-eua-inglaterra",
+   "data": {
+    "title": "Estados Unidos e Inglaterra visitam Ribeirão Preto em busca de base",
+    "title_en": "United States and England visit Ribeirão Preto while scouting base camps",
+    "summary": "As delegações conheceram hotéis e a cidade, segundo o portal local. Nenhuma das duas confirmou a escolha.",
+    "summary_en": "The delegations toured hotels and the city, according to the local outlet. Neither has confirmed a choice.",
+    "why": "A base define a rotina de deslocamento, hospedagem e escolta da equipe durante o torneio.",
+    "why_en": "The base camp shapes a team's travel, lodging and escort routine throughout the tournament.",
+    "category": "organizacao",
+    "level": "media",
+    "cities": [],
+    "teams": [
+     "eua"
+    ],
+    "source": "Portal WMais",
+    "url": "https://wmais.com.br/wsports/selecoes-femininas-dos-estados-unidos-e-inglaterra-podem-escolher-ribeirao-como-sede-de-treinamento-para-a-copa-do-mundo-2027/",
+    "date": "2026-11-27",
+    "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-11-25-cidades-sede-preparativos",
+   "data": {
+    "title": "Cidades-sede detalham mobilidade, obras e festas oficiais",
+    "title_en": "Host cities detail mobility, construction and official fan events",
+    "summary": "Brasília prevê bloqueios de trânsito e Fan Festival para 18 mil pessoas simultâneas. Fortaleza recebe até 13 de janeiro propostas para melhorias no Castelão. Belo Horizonte aponta o prazo como maior desafio.",
+    "summary_en": "Brasília plans road closures and a Fan Festival for 18,000 people at a time. Fortaleza is taking bids until January 13 for upgrades at Castelão. Belo Horizonte names the timeline as its main challenge.",
+    "why": "A segurança não foi tratada em detalhe por nenhuma sede, e a festa de Brasília deve durar 32 dias.",
+    "why_en": "No host city discussed security in detail, and the Brasília fan event is due to run for 32 days.",
+    "category": "cidades",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte",
+     "Brasília",
+     "Fortaleza",
+     "Porto Alegre",
+     "Recife",
+     "Rio de Janeiro",
+     "Salvador",
+     "São Paulo"
+    ],
+    "teams": [],
+    "source": "Painel Notícias",
+    "url": "https://painelnoticias.com.br/esporte/268448/cidades-sede-detalham-os-preparativos-para-a-copa-do-mundo-feminina-da-fifa-2027",
+    "date": "2026-11-25",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-11-17-fifa-47-opcoes-base",
+   "data": {
+    "title": "FIFA amplia para 47 as opções de base para as seleções",
+    "title_en": "FIFA expands team base camp options to 47",
+    "summary": "As combinações de hotel e centro de treinamento estão em 38 cidades. As seleções indicam preferências após o sorteio e a definição da tabela.",
+    "summary_en": "The hotel and training site pairings are spread across 38 cities. Teams submit preferences after the draw and once the schedule is final.",
+    "why": "Leva a operação de segurança também para cidades que não recebem jogos.",
+    "why_en": "It extends the security operation to cities that will not host matches.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "FIFA",
+    "url": "https://inside.fifa.com/tournament-organisation/news/team-base-camp-brochure-womens-world-cup-brazil-2027-expanded",
+    "date": "2026-11-17",
+    "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-11-12-congresso-excecao-orcamento",
+   "data": {
+    "title": "Congresso aprova exceção a travas do Orçamento para gastos com a Copa",
+    "title_en": "Congress approves exception to budget restrictions for World Cup spending",
+    "summary": "O projeto muda as diretrizes do Orçamento de 2026. O governo diz que a medida não cria despesas novas, mas não detalhou o que pretende adotar.",
+    "summary_en": "The bill changes the 2026 budget guidelines. The government says it creates no new spending but did not detail its plans.",
+    "why": "Pode acelerar contratações ligadas ao evento e gerar questionamentos sobre transparência.",
+    "why_en": "It could speed up event contracting and raise transparency questions.",
+    "category": "governo",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/politica/congresso-aprova-excecao-no-orcamento-para-a-copa-feminina-de-2027/",
+    "date": "2026-11-12",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-11-03-salvador-plano-operacional",
+   "data": {
+    "title": "Salvador elabora plano operacional integrado para os sete jogos da Fonte Nova",
+    "title_en": "Salvador drafts integrated operations plan for seven matches at Fonte Nova",
+    "summary": "Órgãos municipais e estaduais preparam medidas para organizar o trânsito e o acesso ao estádio e aos espaços oficiais.",
+    "summary_en": "City and state agencies are preparing measures to manage traffic and access to the stadium and official areas.",
+    "why": "Define fluxos de público e bloqueios no entorno do estádio.",
+    "why_en": "It will define crowd flows and road closures around the stadium.",
+    "category": "cidades",
+    "level": "baixa",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "Alô Alô Bahia",
+    "url": "https://aloalobahia.com/esportes/2026/11/03/copa-do-mundo-feminina-em-salvador-o-que-ja-se-sabe-sobre-a-competicao-na-capital-baiana/",
+    "date": "2026-11-03",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  },
+  {
+   "id": "2026-08-31-alerta-viagem-eua-brasil",
+   "data": {
+    "title": "Estados Unidos mantêm alerta de viagem nível 2 para o Brasil",
+    "title_en": "United States keeps Brazil at travel advisory Level 2",
+    "summary": "O aviso cita crime e sequestro e destaca assaltos com sedativos em bebidas, sobretudo no Rio. Algumas áreas exigem autorização especial para funcionários do governo americano.",
+    "summary_en": "The advisory cites crime and kidnapping and highlights assaults involving sedatives in drinks, especially in Rio. U.S. government employees need special authorization for some areas.",
+    "why": "É a referência oficial para torcedores e delegações americanas no planejamento da viagem.",
+    "why_en": "It is the official reference for U.S. fans and delegations planning travel.",
+    "category": "seguranca",
+    "level": "media",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [
+     "eua"
+    ],
+    "source": "Embaixada dos EUA no Brasil",
+    "url": "https://br.usembassy.gov/travel-advisory-brazil-august-2026/",
+    "date": "2026-08-31",
+    "addedAt": "2026-12-16T19:10:00Z"
+   }
+  },
+  {
+   "id": "2026-06-02-lei-geral-copa-15421",
+   "data": {
+    "title": "Lei Geral da Copa Feminina entra em vigor",
+    "title_en": "Brazil's Women's World Cup law takes effect",
+    "summary": "A Lei 15.421/2026 trata de segurança pública, ingressos, vistos de trabalho, publicidade e comércio no entorno dos eventos. Permite feriado nacional em dias de jogo do Brasil.",
+    "summary_en": "Law 15,421/2026 covers public security, tickets, work visas, advertising and commerce around venues. It allows national holidays on days Brazil plays.",
+    "why": "É a base legal da operação, incluindo as áreas de restrição comercial perto dos estádios.",
+    "why_en": "It is the legal basis for the operation, including commercial restriction zones near stadiums.",
+    "category": "leis",
+    "level": "media",
+    "cities": [],
+    "teams": [],
+    "source": "Agência Senado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/06/02/sancionada-lei-com-as-regras-para-a-copa-do-mundo-feminina-de-2027",
+    "date": "2026-06-02",
+    "addedAt": "2026-12-16T19:00:00Z"
+   }
+  }
+ ],
+ "runs": [
+  {
+   "id": "2026-12-17-manha",
+   "data": {
+    "at": "2026-12-17T09:42:00Z",
+    "summary": "A Copa passou de 1 milhão de ingressos vendidos, e a FIFA adiou a decisão sobre a premiação. Não apareceu protesto de rua ligado ao torneio, mas há disputas trabalhistas no transporte de Belo Horizonte e da região de Salvador.",
+    "summary_en": "The World Cup topped 1 million tickets sold, and FIFA delayed its prize money decision. No street protest linked to the tournament was found, but there are transit labor disputes in Belo Horizonte and the Salvador area.",
+    "top": [
+     "2026-12-16-um-milhao-ingressos",
+     "2026-12-16-prf-workshop-planejamento",
+     "2026-12-16-bh-acordo-greve-onibus"
+    ],
+    "added": 3
+   }
+  }
+ ],
+ "config": [
+  {
+   "id": "sources",
+   "data": {
+    "groups": [
+     {
+      "name": "Órgãos oficiais do Brasil",
+      "name_en": "Brazilian government",
+      "items": [
+       "Ministério da Justiça e Senasp",
+       "Polícia Federal",
+       "PRF",
+       "GSI",
+       "Ministério do Esporte",
+       "Agência Brasil",
+       "Câmara",
+       "Senado",
+       "TCU",
+       "secretarias de segurança das oito sedes"
+      ]
+     },
+     {
+      "name": "Imprensa nacional",
+      "name_en": "National press",
+      "items": [
+       "g1",
+       "Folha",
+       "Estadão",
+       "O Globo",
+       "UOL",
+       "CNN Brasil",
+       "Metrópoles",
+       "Valor"
+      ]
+     },
+     {
+      "name": "Imprensa das cidades-sede",
+      "name_en": "Host-city press",
+      "items": [
+       "Estado de Minas",
+       "O Tempo",
+       "Correio Braziliense",
+       "Diário do Nordeste",
+       "O Povo",
+       "GZH",
+       "Correio do Povo",
+       "JC",
+       "Diario de Pernambuco",
+       "A Tarde",
+       "Correio"
+      ]
+     },
+     {
+      "name": "Organização e entidades",
+      "name_en": "Organizers and federations",
+      "items": [
+       "FIFA",
+       "CBF",
+       "U.S. Soccer",
+       "FIFPRO"
+      ]
+     },
+     {
+      "name": "Fontes internacionais",
+      "name_en": "International sources",
+      "items": [
+       "Departamento de Estado dos EUA",
+       "Embaixada dos EUA no Brasil",
+       "OSAC",
+       "Associated Press",
+       "Reuters",
+       "ESPN",
+       "The Athletic",
+       "The Guardian"
+      ]
+     },
+     {
+      "name": "Varredura aberta",
+      "name_en": "Open web sweep",
+      "items": [
+       "busca geral na internet em português e inglês, para captar fontes locais fora da lista"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "teams",
+   "data": {
+    "brasil": {
+     "matches": [
+      {
+       "city": "Rio de Janeiro",
+       "date": "2027-06-24",
+       "game": "Brasil x Nova Zelândia",
+       "game_en": "Brazil vs. New Zealand",
+       "time": "16h",
+       "venue": "Maracanã"
+      },
+      {
+       "city": "São Paulo",
+       "date": "2027-06-29",
+       "game": "Brasil x Coreia do Norte",
+       "game_en": "Brazil vs. North Korea",
+       "time": "20h",
+       "venue": "Arena Itaquera"
+      },
+      {
+       "city": "Brasília",
+       "date": "2027-07-04",
+       "game": "Brasil x Áustria ou El Salvador",
+       "game_en": "Brazil vs. Austria or El Salvador",
+       "time": "19h",
+       "venue": "Mané Garrincha"
+      }
+     ],
+     "note": "",
+     "note_en": ""
+    },
+    "eua": {
+     "matches": [
+      {
+       "city": "Porto Alegre",
+       "date": "2027-06-28",
+       "game": "Estados Unidos x Filipinas",
+       "game_en": "United States vs. Philippines",
+       "time": "21h",
+       "venue": "Beira-Rio"
+      },
+      {
+       "city": "São Paulo",
+       "date": "2027-07-04",
+       "game": "Estados Unidos x Irlanda",
+       "game_en": "United States vs. Ireland",
+       "time": "16h",
+       "venue": "Arena Itaquera"
+      },
+      {
+       "city": "Brasília",
+       "date": "2027-07-08",
+       "game": "Suécia x Estados Unidos",
+       "game_en": "Sweden vs. United States",
+       "time": "21h",
+       "venue": "Mané Garrincha"
+      }
+     ],
+     "note": "Se for primeira do grupo: Brasília (13/7), São Paulo (17/7), Rio (21/7) e final no Rio (25/7). Se for segunda: Salvador (12/7), Rio (16/7), São Paulo (20/7) e final no Rio (25/7).",
+     "note_en": "If first in the group: Brasília (July 13), São Paulo (July 17), Rio (July 21) and the final in Rio (July 25). If second: Salvador (July 12), Rio (July 16), São Paulo (July 20) and the final in Rio (July 25)."
+    }
+   }
+  }
+ ]
+}
