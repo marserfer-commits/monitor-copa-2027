@@ -620,6 +620,27 @@
    }
   },
   {
+   "id": "2026-10-19-mprj-mjsp-violencia-genero-copa",
+   "data": {
+    "title": "MP do Rio e Ministério da Justiça discutem prevenção de violência contra mulheres na Copa",
+    "title_en": "Rio prosecutors and Justice Ministry discuss preventing violence against women at the World Cup",
+    "summary": "O Ministério Público do Rio participou de reunião no Ministério da Justiça e Segurança Pública, em Brasília, sobre prevenção da violência de gênero e do assédio durante a Copa. Foram discutidos protocolos e medidas coordenadas de prevenção e resposta em estádios, aeroportos e outros espaços ligados ao evento.",
+    "summary_en": "Rio de Janeiro state prosecutors (MPRJ) joined a meeting at the federal Ministry of Justice and Public Security in Brasília on preventing gender-based violence and harassment during the World Cup. Participants discussed coordinated protocols for prevention and response in stadiums, airports and other event venues.",
+    "why": "Indica que haverá protocolos comuns de atendimento a casos de assédio nos estádios e no transporte, que as equipes de segurança precisarão conhecer.",
+    "why_en": "Signals shared protocols for handling harassment cases at stadiums and in transit, which security teams will need to know.",
+    "category": "seguranca",
+    "level": "baixa",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "MPRJ",
+    "url": "https://www.mprj.mp.br/visualizar?noticiaId=245302",
+    "date": "2026-10-19",
+    "addedAt": "2026-12-17T23:42:00Z"
+   }
+  },
+  {
    "id": "2026-08-31-alerta-viagem-eua-brasil",
    "data": {
     "title": "Estados Unidos mantêm alerta de viagem nível 2 para o Brasil",
