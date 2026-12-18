@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-17-castelao-reforma-365-milhoes",
+   "data": {
+    "title": "Reforma do Castelão para a Copa está orçada em R$ 365 milhões",
+    "title_en": "Castelão stadium overhaul for the World Cup budgeted at R$365 million",
+    "summary": "Edital do governo do Ceará estima em R$ 365 milhões a maior reforma da Arena Castelão desde 2012, com R$ 264,6 milhões em obras de engenharia, troca de cadeiras, instalações elétricas e hidráulicas, automação e gramado. A licitação vai até 13 de janeiro e as primeiras intervenções internas estão previstas para 15 de fevereiro de 2027.",
+    "summary_en": "A Ceará state government bid notice puts the largest renovation of Fortaleza's Arena Castelão since 2012 at R$365 million (about US$66 million), including R$264.6 million in engineering work, new seats, electrical and plumbing systems, automation and the pitch. Bidding runs until January 13, and the first interior work is scheduled to start on February 15, 2027.",
+    "why": "O cronograma apertado deixa pouco mais de quatro meses de obras antes da Copa, o que pode afetar testes operacionais e de segurança no estádio.",
+    "why_en": "The tight schedule leaves just over four months of construction before the tournament, which could squeeze operational and security testing at the stadium.",
+    "category": "cidades",
+    "level": "media",
+    "cities": [
+     "Fortaleza"
+    ],
+    "teams": [],
+    "source": "O Povo",
+    "url": "https://www.opovo.com.br/esportes/futebol/copa-do-mundo-feminina/2026/12/17/obras-no-castelao-para-copa-feminina-sao-estimadas-em-rs-365-milhoes.html",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-18T09:55:00Z"
+   }
+  },
+  {
    "id": "2026-12-17-venda-geral-ingressos-21-dezembro",
    "data": {
     "title": "Venda geral de ingressos da Copa abre em 21 de dezembro",
@@ -418,6 +439,25 @@
    }
   },
   {
+   "id": "2026-12-04-senacon-nota-tecnica-ingressos",
+   "data": {
+    "title": "Senacon fixa entendimento sobre cancelamento, reembolso e revenda de ingressos",
+    "title_en": "Brazil's consumer protection agency sets rules on ticket cancellations, refunds and resale",
+    "summary": "Despacho publicado no Diário Oficial acolhe nota técnica da Secretaria Nacional do Consumidor sobre ingressos da Copa: cancelamento em até 7 dias da compra, respeitadas 24 horas antes da partida, reembolso integral e imediato, plataforma oficial de revenda e transferência gratuita.",
+    "summary_en": "An order published in Brazil's Federal Official Gazette adopts a technical note from Senacon, the Justice Ministry's National Consumer Secretariat, on World Cup tickets: cancellation within 7 days of purchase as long as it is at least 24 hours before the match, full and immediate refunds, an official resale platform and free ticket transfers.",
+    "why": "Regras claras de revenda oficial ajudam a reduzir cambismo e fraudes com ingressos falsos perto dos estádios.",
+    "why_en": "Clear official resale rules help curb scalping and fake-ticket fraud around stadiums.",
+    "category": "leis",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "Atlas Público / Diário Oficial da União",
+    "url": "https://atlaspublico.com.br/noticias/diretor-do-departamento-de-defesa-do-consumidor-acolhe-nota-107855",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-18T09:55:00Z"
+   }
+  },
+  {
    "id": "2026-12-04-mgi-ciberseguranca-copa",
    "data": {
     "title": "Ministério da Gestão assume a segurança digital da organização da Copa",
@@ -776,17 +816,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-17-tarde",
+   "id": "2026-12-18-manha",
    "data": {
-    "at": "2026-12-17T23:25:00Z",
-    "summary": "A greve de ônibus em Belo Horizonte segue sem acordo, e a venda geral de ingressos abre em 21 de dezembro. Entraram ainda registros sobre segurança em Salvador e gramados dos estádios; não apareceu protesto de rua ligado à Copa.",
-    "summary_en": "The Belo Horizonte bus strike remains unresolved, and general ticket sales open December 21. Items on security in Salvador and stadium turf were also added; no street protest linked to the World Cup was found.",
+    "at": "2026-12-18T09:56:00Z",
+    "summary": "Verificação sem fatos de segurança novos e sem novo protesto ligado à Copa; entraram a estimativa de R$ 365 milhões para a reforma do Castelão e a nota da Senacon sobre ingressos. A greve de ônibus em Belo Horizonte segue como ponto de atenção.",
+    "summary_en": "No new security developments and no new World Cup-related protests in this check; added the R$365 million estimate for the Castelão stadium overhaul and Senacon's ticketing note. The Belo Horizonte bus strike remains a point of attention.",
     "top": [
      "2026-12-17-bh-motoristas-rejeitam-proposta",
-     "2026-12-17-venda-geral-ingressos-21-dezembro",
-     "2026-12-16-prf-workshop-planejamento"
+     "2026-12-17-castelao-reforma-365-milhoes",
+     "2026-12-17-venda-geral-ingressos-21-dezembro"
     ],
-    "added": 9
+    "added": 2
    }
   }
  ],
