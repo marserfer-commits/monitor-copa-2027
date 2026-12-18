@@ -111,7 +111,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:var(--a);stroke-width:1.6;stroke-l
 @media(max-width:980px){.grid{grid-template:"b b" auto "r d" auto "c c" auto/minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:600px){.grid{grid-template:"b" auto "r" auto "c" auto "d" auto/minmax(0,1fr)}#cities{grid-template-columns:repeat(2,minmax(0,1fr))}.p{padding:16px}}
 </style>
-<div id="vm"><div class="in grid">
+<div id="vm"><form class="in srch" id="srch" role="search"><input id="q2" type="search" autocomplete="off"><button type="submit" data-t="go2"></button></form><div class="in grid">
 <section class="p brief"><h2 data-t="brf"></h2><p id="brief"></p><ol id="tops"></ol></section>
 <section class="p ringp"><h2 data-t="f2"></h2><div id="ring"></div></section>
 <section class="p cit"><h2 data-t="hc"></h2><div id="cities"></div></section>
@@ -122,6 +122,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:var(--a);stroke-width:1.6;stroke-l
 .feed{padding-block:24px 48px}.feed>h2{font-size:calc(32px*var(--hs))}
 #cats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:16px 0 12px}
 #cats button{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:left;font-size:15px;line-height:1.2;display:flex;flex-direction:column;gap:10px;min-height:104px}#cats button span{display:flex;width:100%;justify-content:space-between;align-items:center;font:var(--hw) calc(24px*var(--hs))/1 var(--h);font-variant-numeric:lining-nums}
+.srch{display:flex;gap:10px;padding-block:20px 4px}.srch input,.tools input{background:var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3b84d' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat 14px 50%/20px;padding-left:44px}.srch input{flex:1;min-width:0;min-height:54px;border:1px solid var(--line);border-radius:12px;font-size:18px;color:var(--ink)}.srch input:focus{border-color:var(--gold,#e3b84d);outline:none}.srch button{min-height:54px;padding:0 22px;border-radius:12px;background:#e3b84d;color:#14181a;font-weight:700;font-size:16px}html[data-v=radar] .srch{display:none}@media(max-width:600px){.srch input{font-size:16px}.srch button{padding:0 14px}}
 .tools{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr)) auto auto;gap:10px}
 .tools>*,.more{min-height:46px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px}.tools select{padding-inline:8px}.tools ::placeholder{color:var(--soft);opacity:1}option{background:var(--panel);color:var(--ink)}
 #sav[aria-pressed=true]{border-color:var(--a);color:var(--a)}#copy{background:var(--a);border-color:var(--a);color:var(--on);font-weight:600}
@@ -190,7 +191,7 @@ pt:{loc:'pt-BR',tm:'Briefing de notícias',tmp:'O que sites e jornais publicaram
  f3:'Sobre',ind:'Projeto independente, sem vínculo com a FIFA.',by:'Este painel foi desenvolvido por ',by2:', com apoio de inteligência artificial (Claude).',f3p:'Sem vínculo com a FIFA, federações ou órgãos públicos. Não substitui monitoramento em tempo real.',f4:'Fontes consultadas',
  scn:'Cenário',sct:'Ver o cenário de outra cidade-sede',brf:'Resumo da última verificação',dy:'Notícias nos últimos 14 dias',tdy:'hoje',tot:'notícias',sl:{alta:'Alta',media:'Média',baixa:'Baixa'},cat:{seguranca:'Segurança',protestos:'Protestos e greves',governo:'Governo e orçamento',organizacao:'FIFA e organização',cidades:'Cidades e mobilidade',leis:'Leis e Justiça'},
  lv:{alta:'Atenção alta',media:'Atenção média',baixa:'Atenção baixa'},lv0:'Toda atenção',per:[['0','Todo o período'],['1','Hoje e ontem'],['7','Últimos 7 dias'],['30','Últimos 30 dias']],team0:'Todas as seleções',
- q:'Buscar por palavra, órgão ou fonte',sav:'Salvas',copy:'Copiar briefing',more:'Mostrar mais',all:'Todas',allc:'Todas as sedes',nat:'Nacional',why:'Por que importa:',other:'Outros',
+ q:'Buscar por palavra, órgão ou fonte',q2:'Pesquisar notícias: cidade, órgão, assunto…',go2:'Pesquisar',sav:'Salvas',copy:'Copiar briefing',more:'Mostrar mais',all:'Todas',allc:'Todas as sedes',nat:'Nacional',why:'Por que importa:',other:'Outros',
  d1:n=>n===1?'dia para a abertura':'dias para a abertura',d2:'24 de junho de 2027',d3:'24 de junho a 25 de julho',d4:'Copa do Mundo no Brasil',live:'Em jogo',end:'Fim',tod:'Hoje, ',yes:'Ontem, ',
  found:(n,c)=>`${n} ${n===1?'notícia':'notícias'}${c?' em '+c:''}`,news:'Notícias',
  out:'Não foi possível carregar as notícias agora.',err:'Não foi possível carregar as notícias agora. Reabra a página em alguns minutos.',
@@ -205,7 +206,7 @@ en:{loc:'en-US',tm:'News Briefing',tmp:'What websites and newspapers published, 
  f3:'About',ind:'Independent project, not affiliated with FIFA.',by:'This dashboard was developed by ',by2:', with the support of Super Intelligence (SI), using Claude.',f3p:'Not affiliated with FIFA, any federation or any government agency. It does not replace real-time monitoring.',f4:'Sources consulted',
  scn:'Scene',sct:'See another host city’s scene',brf:'Latest summary',dy:'News in the past 14 days',tdy:'today',tot:'stories',sl:{alta:'High',media:'Medium',baixa:'Low'},cat:{seguranca:'Security',protestos:'Protests and strikes',governo:'Government and budget',organizacao:'FIFA and operations',cidades:'Cities and mobility',leis:'Law and courts'},
  lv:{alta:'High attention',media:'Medium attention',baixa:'Low attention'},lv0:'Any attention level',per:[['0','All dates'],['1','Today and yesterday'],['7','Last 7 days'],['30','Last 30 days']],team0:'All teams',
- q:'Search by keyword, agency or source',sav:'Saved',copy:'Copy briefing',more:'Show more',all:'All',allc:'All host cities',nat:'Nationwide',why:'Why it matters:',other:'Other',
+ q:'Search by keyword, agency or source',q2:'Search the news: city, agency, topic…',go2:'Search',sav:'Saved',copy:'Copy briefing',more:'Show more',all:'All',allc:'All host cities',nat:'Nationwide',why:'Why it matters:',other:'Other',
  d1:n=>n===1?'day to kickoff':'days to kickoff',d2:'June 24, 2027',d3:'June 24 to July 25',d4:'World Cup in Brazil',live:'Live',end:'Over',tod:'Today, ',yes:'Yesterday, ',
  found:(n,c)=>`${n} ${n===1?'story':'stories'}${c?' in '+c:''}`,news:'News',
  out:'The news could not be loaded right now.',err:'The news could not be loaded right now. Reopen the page in a few minutes.',
@@ -313,7 +314,7 @@ function words(){
   const opt=a=>a.map(([v,x])=>`<option value="${v}">${x}</option>`).join('');
   $('per').innerHTML=opt(t.per);$('lvl').innerHTML=opt([['',t.lv0],...Object.entries(t.lv)]);
   $('team').innerHTML=opt([['',t.team0],...Object.entries(TEAM).map(([k,v])=>[k,v[lg==='en'?1:0]])]);
-  $('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('per').setAttribute('aria-label',t.lp);$('lvl').setAttribute('aria-label',t.ll);$('team').setAttribute('aria-label',t.lt);
+  $('q').placeholder=t.q;$('q2').placeholder=t.q2;$('q2').setAttribute('aria-label',t.q2);$('q').setAttribute('aria-label',t.q);$('per').setAttribute('aria-label',t.lp);$('lvl').setAttribute('aria-label',t.ll);$('team').setAttribute('aria-label',t.lt);
   $('sav').textContent=t.sav;$('copy').textContent=t.copy;$('more').textContent=t.more;
   $('src').hidden=!sources.length;$('srcs').innerHTML=sources.map(g=>`<p><b>${esc(tx(g,'name'))}</b><br>${(Array.isArray(g.items)?g.items:[]).map(esc).join(', ')}</p>`).join('');
   const m=['mariocunha','outlook.com'].join('@');$('by').innerHTML=`${t.by}<a href="mailto:${m}" title="${m}">Mario Cunha</a>${t.by2}`;
@@ -341,9 +342,9 @@ function draw(){
   }
   $('list').innerHTML=h;$('more').hidden=r.length<=shown;
 }
-const sync=()=>{$('q').value=f.q;$('per').value=f.per;$('lvl').value=f.lvl;$('team').value=f.team};
+const sync=()=>{$('q').value=f.q;$('q2').value=f.q;$('per').value=f.per;$('lvl').value=f.lvl;$('team').value=f.team};
 const go=()=>{shown=60;keep();draw()};
-$('q').oninput=e=>{f.q=e.target.value;go()};
+$('q').oninput=e=>{f.q=e.target.value;$('q2').value=f.q;go()};$('q2').oninput=e=>{f.q=e.target.value;$('q').value=f.q;go()};$('srch').onsubmit=e=>{e.preventDefault();f.q=$('q2').value;$('q').value=f.q;go();$('found').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})};
 $('per').onchange=e=>{f.per=e.target.value;go()};
 $('lvl').onchange=e=>{f.lvl=e.target.value;go()};
 $('team').onchange=e=>{f.team=e.target.value;go()};
