@@ -149,6 +149,25 @@
    }
   },
   {
+   "id": "2026-12-15-senado-isencoes-tributarias-copa",
+   "data": {
+    "title": "Senado aprova isenções de tributos federais para a Copa e texto vai à sanção",
+    "title_en": "Senate approves federal tax exemptions for the World Cup; bill goes to the president",
+    "summary": "O Senado aprovou em 15 de dezembro o PL 5.742/2026, do Executivo, que isenta a FIFA, suas subsidiárias e parte das importações e rendimentos ligados ao torneio de tributos federais como IR, IOF, IPI, CSLL, PIS/Pasep e Cofins. O governo estima renúncia de R$ 123,97 milhões entre 2026 e 2028. O texto segue para sanção presidencial.",
+    "summary_en": "On December 15, Brazil's Senate passed bill PL 5.742/2026, sent by the executive branch, exempting FIFA, its subsidiaries and certain tournament-related imports and income from federal taxes, including income tax, the IOF financial transactions tax, the IPI industrial products tax, the CSLL corporate profit tax and the PIS/Pasep and Cofins payroll and revenue taxes. The government estimates R$123.97 million in forgone revenue from 2026 to 2028. The bill now goes to the president for signature.",
+    "why": "Completa uma das garantias legais dadas à FIFA e destrava importações e contratos ligados à operação do torneio.",
+    "why_en": "It fulfills one of the legal guarantees made to FIFA and clears the way for imports and contracts tied to running the tournament.",
+    "category": "leis",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "Agência Senado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-18T20:50:00Z"
+   }
+  },
+  {
    "id": "2026-12-15-bahia-treinamento-antidrone",
    "data": {
     "title": "Bahia treina policiais para operar sistema antidrone que será usado na Copa",
@@ -816,17 +835,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-18-manha",
+   "id": "2026-12-18-tarde",
    "data": {
-    "at": "2026-12-18T09:56:00Z",
-    "summary": "Verificação sem fatos de segurança novos e sem novo protesto ligado à Copa; entraram a estimativa de R$ 365 milhões para a reforma do Castelão e a nota da Senacon sobre ingressos. A greve de ônibus em Belo Horizonte segue como ponto de atenção.",
-    "summary_en": "No new security developments and no new World Cup-related protests in this check; added the R$365 million estimate for the Castelão stadium overhaul and Senacon's ticketing note. The Belo Horizonte bus strike remains a point of attention.",
+    "at": "2026-12-18T20:50:00Z",
+    "summary": "Sem fatos de segurança novos e sem protesto ligado à Copa; entrou a aprovação, pelo Senado, das isenções tributárias do torneio. A greve de ônibus em Belo Horizonte continuou nesta sexta, com audiência de conciliação no TRT-MG.",
+    "summary_en": "No new security developments and no World Cup-related protests; added the Senate's approval of the tournament's tax exemptions. The Belo Horizonte bus strike continued on Friday, with a mediation hearing at the regional labor court (TRT-MG).",
     "top": [
      "2026-12-17-bh-motoristas-rejeitam-proposta",
-     "2026-12-17-castelao-reforma-365-milhoes",
-     "2026-12-17-venda-geral-ingressos-21-dezembro"
+     "2026-12-17-venda-geral-ingressos-21-dezembro",
+     "2026-12-15-senado-isencoes-tributarias-copa"
     ],
-    "added": 2
+    "added": 1
    }
   }
  ],
