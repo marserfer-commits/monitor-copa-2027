@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-19-bh-greve-oitavo-dia-trt",
+   "data": {
+    "title": "Greve de ônibus na Grande BH chega ao oitavo dia e TRT manda refazer assembleia",
+    "title_en": "Belo Horizonte bus strike hits day eight as labor court orders a new union vote",
+    "summary": "Grupos independentes de motoristas fecharam garagens em Santa Luzia e Ribeirão das Neves em 18/12, depois de a categoria rejeitar a proposta das empresas. O TRT-MG manteve o acordo de 16/12, apontou irregularidades na assembleia anterior, mandou fazer nova votação em até 48 horas e manteve a frota mínima de 60%; nova audiência está marcada para 21/12.",
+    "summary_en": "Independent groups of drivers blocked bus garages in Santa Luzia and Ribeirão das Neves on Dec. 18 after the workforce rejected the companies' offer. The Minas Gerais Regional Labor Court (TRT-MG) upheld the Dec. 16 deal, flagged irregularities in the previous union assembly, ordered a new vote within 48 hours, and kept a 60% minimum-service requirement; another hearing is set for Dec. 21.",
+    "why": "Mostra que paralisações no transporte de Belo Horizonte podem continuar mesmo após acordo formal entre sindicato e empresas.",
+    "why_en": "Shows that transit stoppages in Belo Horizonte can persist even after a formal union-employer deal.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte"
+    ],
+    "teams": [],
+    "source": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/greve-de-onibus-em-bh-o-que-se-sabe-sobre-a-paralisacao/",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-19T20:50:00Z"
+   }
+  },
+  {
    "id": "2026-12-18-sp-suspende-aulas-semifinal",
    "data": {
     "title": "São Paulo suspende aulas da rede municipal no dia da semifinal em Itaquera",
@@ -877,17 +898,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-19-manha",
+   "id": "2026-12-19-tarde",
    "data": {
-    "at": "2026-12-19T09:52:00Z",
-    "summary": "Pouca novidade: São Paulo suspendeu as aulas municipais no dia da semifinal (20/7) e torcedores relataram falhas no site de ingressos da FIFA. Não apareceu protesto nem convocação de ato ligado à Copa; seguem no radar a possível greve de rodoviários na região de Salvador a partir de 24/12 e o impasse dos motoristas de ônibus em BH.",
-    "summary_en": "Little new: São Paulo canceled city school classes on semifinal day (July 20) and fans reported glitches on FIFA's ticket site. No World Cup-related protests or announced demonstrations surfaced; still on watch are a possible bus workers' strike in the Salvador area from Dec. 24 and the bus drivers' wage dispute in Belo Horizonte.",
+    "at": "2026-12-19T20:50:00Z",
+    "summary": "Uma notícia nova: a greve de ônibus na Grande BH chegou ao oitavo dia, e o TRT-MG mandou refazer a assembleia dos motoristas. Fora essa paralisação, não apareceram novos protestos nem outras novidades relevantes da organização.",
+    "summary_en": "One new item: the Belo Horizonte bus strike reached its eighth day, and the labor court ordered drivers to vote again. Apart from that stoppage, no new protests or other significant organizational news turned up.",
     "top": [
-     "2026-12-14-salvador-rodoviarios-possivel-greve",
-     "2026-12-17-bh-motoristas-rejeitam-proposta",
-     "2026-12-18-sp-suspende-aulas-semifinal"
+     "2026-12-19-bh-greve-oitavo-dia-trt",
+     "2026-12-17-venda-geral-ingressos-21-dezembro",
+     "2026-12-14-salvador-rodoviarios-possivel-greve"
     ],
-    "added": 2
+    "added": 1
    }
   }
  ],
