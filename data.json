@@ -919,17 +919,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-20-manha",
+   "id": "2026-12-20-tarde",
    "data": {
-    "at": "2026-12-20T09:55:00Z",
-    "summary": "Manhã de pouca novidade: a única notícia nova é o desconto de R$ 2 milhões aplicado pela Prefeitura de BH às empresas de ônibus, com audiência de conciliação da greve marcada para 21/12. Não apareceu protesto nem convocação de ato ligado à Copa; a venda geral de ingressos abre na segunda-feira (21).",
-    "summary_en": "A quiet morning: the only new item is Belo Horizonte withholding R$2 million from bus companies, with a strike mediation hearing set for Dec. 21. No World Cup-related protests or announced demonstrations surfaced; general ticket sales open Monday, Dec. 21.",
+    "at": "2026-12-20T20:55:00Z",
+    "summary": "Tarde sem novidade relevante: a greve de ônibus na Grande BH segue indefinida, com nova audiência de conciliação no TRT-MG na segunda-feira (21), mesmo dia em que abre a venda geral de ingressos. Não apareceu protesto nem convocação de ato ligado à Copa.",
+    "summary_en": "No significant news this afternoon: the Belo Horizonte bus strike remains unresolved, with a new labor court mediation hearing on Monday, Dec. 21, the same day general ticket sales open. No World Cup-related protests or announced demonstrations surfaced.",
     "top": [
      "2026-12-17-venda-geral-ingressos-21-dezembro",
      "2026-12-19-bh-prefeitura-desconta-repasses-greve",
      "2026-12-14-salvador-rodoviarios-possivel-greve"
     ],
-    "added": 1
+    "added": 0
    }
   }
  ],
@@ -958,6 +958,7 @@
       "name": "Imprensa nacional",
       "name_en": "National press",
       "items": [
+       "ge (Globo Esporte)",
        "g1",
        "Folha",
        "Estadão",
