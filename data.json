@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-21-bh-greve-onibus-encerrada-acordo",
+   "data": {
+    "title": "Motoristas aceitam acordo no TRT e greve de ônibus na Grande BH é encerrada",
+    "title_en": "Drivers accept labor-court deal, ending the Belo Horizonte metro-area bus strike",
+    "summary": "Em votação entre 20 e 21 de dezembro, com mais de mil votos favoráveis, os motoristas de Belo Horizonte e da região metropolitana aprovaram a proposta mediada pela Justiça do Trabalho. O acordo, apresentado em audiência de conciliação no TRT-MG, prevê reajuste de 5,6% e vale-alimentação de R$ 1.100.",
+    "summary_en": "In a vote held Dec. 20–21 with more than 1,000 votes in favor, bus drivers in Belo Horizonte and its metro area approved the proposal mediated by the labor courts. The deal, presented at a conciliation hearing at Minas Gerais's Regional Labor Court (TRT-MG), includes a 5.6% raise and a meal allowance of R$1,100 (about US$200).",
+    "why": "Encerra a paralisação que afetava o transporte coletivo de uma cidade-sede, mas o histórico recente de greves segue como fator de risco para a mobilidade em dias de jogo.",
+    "why_en": "It ends the stoppage that disrupted public transit in a host city, though the recent strike history remains a risk factor for game-day mobility.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Belo Horizonte"
+    ],
+    "teams": [],
+    "source": "BHAZ",
+    "url": "https://bhaz.com.br/noticias/bh/motoristas-de-onibus-aceitam-acordo-e-greve-e-encerrada-em-bh/",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:50:00Z"
+   }
+  },
+  {
    "id": "2026-12-21-venda-geral-aberta-limites",
    "data": {
     "title": "Venda geral abre com limite de 10 ingressos por jogo e 1,1 milhão já vendidos",
@@ -959,14 +980,14 @@
  ],
  "runs": [
   {
-   "id": "2026-12-21-manha",
+   "id": "2026-12-21-tarde",
    "data": {
-    "at": "2026-12-21T09:41:47Z",
-    "summary": "Sem novidade relevante de segurança desde a última verificação; a venda geral de ingressos abre hoje às 10h no site da FIFA. Em Belo Horizonte, a greve de ônibus foi suspensa para assembleias, mas há paralisações dissidentes, e nova conciliação no TRT ocorre hoje; nenhum protesto ligado à Copa apareceu.",
-    "summary_en": "No relevant new security developments since the last check; general ticket sales open today at 10 a.m. Brasília time on FIFA's website. In Belo Horizonte, the bus strike was paused for union votes but breakaway stoppages continue, with a new labor-court conciliation hearing today; no Cup-related protest surfaced.",
+    "at": "2026-12-21T20:50:00Z",
+    "summary": "A greve de ônibus na Grande BH terminou após acordo no TRT; a venda geral de ingressos segue aberta no site oficial da FIFA. Não houve outra novidade relevante de segurança nem apareceu protesto ligado à Copa.",
+    "summary_en": "The Belo Horizonte metro-area bus strike ended after a labor-court deal; general ticket sales remain open on FIFA's official site. There were no other relevant security developments, and no Cup-related protest surfaced.",
     "top": [
-     "2026-12-17-venda-geral-ingressos-21-dezembro",
-     "2026-12-20-bh-greve-suspensa-paralisacoes-dissidentes",
+     "2026-12-21-bh-greve-onibus-encerrada-acordo",
+     "2026-12-21-venda-geral-aberta-limites",
      "2026-12-14-pf-drones-sorteio-rio"
     ],
     "added": 1
