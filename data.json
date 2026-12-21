@@ -1,6 +1,25 @@
 {
  "news": [
   {
+   "id": "2026-12-21-venda-geral-aberta-limites",
+   "data": {
+    "title": "Venda geral abre com limite de 10 ingressos por jogo e 1,1 milhão já vendidos",
+    "title_en": "General sale opens with a 10-ticket-per-match cap and 1.1 million already sold",
+    "summary": "A FIFA abriu às 10h a venda geral de ingressos avulsos, por ordem de chegada, até 23 de março de 2027. O limite é de 10 ingressos por partida e 100 no torneio por domicílio. Até 18 de dezembro, 1.097.053 ingressos já tinham sido vendidos; na pré-venda Visa, os da abertura e da final acabaram em 70 minutos.",
+    "summary_en": "FIFA opened general single-match ticket sales at 10 a.m., first come, first served, through March 23, 2027. Each household may buy up to 10 tickets per match and 100 across the tournament. By December 18, 1,097,053 tickets had been sold; in the Visa presale, opening-match and final tickets sold out in 70 minutes.",
+    "why": "O limite por domicílio dificulta a compra em grande volume para revenda, e a procura alta tende a alimentar cambistas e golpes fora do site oficial.",
+    "why_en": "The household cap makes bulk buying for resale harder, while high demand tends to fuel scalping and scams outside the official site.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "Exame",
+    "url": "https://exame.com/esporte/copa-feminina-2027-ingressos-publico-geral-como-comprar/",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T15:40:00Z"
+   }
+  },
+  {
    "id": "2026-12-20-bh-greve-suspensa-paralisacoes-dissidentes",
    "data": {
     "title": "Greve de ônibus em BH é suspensa para assembleias, mas paralisações dissidentes continuam",
