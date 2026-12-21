@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-20-bh-greve-suspensa-paralisacoes-dissidentes",
+   "data": {
+    "title": "Greve de ônibus em BH é suspensa para assembleias, mas paralisações dissidentes continuam",
+    "title_en": "Belo Horizonte bus strike paused for union votes, but breakaway stoppages continue",
+    "summary": "O sindicato dos motoristas suspendeu oficialmente a greve para consultar a categoria sobre a proposta de reajuste de 5,6% e vale-alimentação de R$ 1.100, mas grupos dissidentes seguem com paralisações por conta própria. Nova audiência de conciliação no TRT-MG está marcada para segunda-feira, 21/12, às 16h; na sexta (18/12), as interrupções afetaram ao menos 40% da frota.",
+    "summary_en": "The bus drivers' union officially paused the strike to poll members on a proposed 5.6% raise and a 1,100-real (about US$200) meal allowance, but breakaway groups of drivers keep staging stoppages on their own. A new conciliation hearing at the Minas Gerais regional labor court (TRT-MG) is set for Monday, December 21, at 4 p.m.; on Friday (Dec. 18), disruptions hit at least 40% of the fleet.",
+    "why": "Paralisações fora do controle do sindicato tornam menos previsível o transporte público de uma cidade-sede.",
+    "why_en": "Stoppages outside the union's control make public transit in a host city less predictable.",
+    "category": "protestos",
+    "level": "baixa",
+    "cities": [
+     "Belo Horizonte"
+    ],
+    "teams": [],
+    "source": "O Tempo",
+    "url": "https://www.otempo.com.br/cidades/2026/12/20/vai-ter-onibus-em-bh-nesta-segunda-nova-audiencia-tenta-encerrar-impasse-da-greve",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-21T09:41:47Z"
+   }
+  },
+  {
    "id": "2026-12-19-bh-prefeitura-desconta-repasses-greve",
    "data": {
     "title": "Prefeitura de BH desconta R$ 2 milhões das empresas de ônibus e greve vai a conciliação no dia 21",
@@ -919,17 +940,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-20-tarde",
+   "id": "2026-12-21-manha",
    "data": {
-    "at": "2026-12-20T20:55:00Z",
-    "summary": "Tarde sem novidade relevante: a greve de ônibus na Grande BH segue indefinida, com nova audiência de conciliação no TRT-MG na segunda-feira (21), mesmo dia em que abre a venda geral de ingressos. Não apareceu protesto nem convocação de ato ligado à Copa.",
-    "summary_en": "No significant news this afternoon: the Belo Horizonte bus strike remains unresolved, with a new labor court mediation hearing on Monday, Dec. 21, the same day general ticket sales open. No World Cup-related protests or announced demonstrations surfaced.",
+    "at": "2026-12-21T09:41:47Z",
+    "summary": "Sem novidade relevante de segurança desde a última verificação; a venda geral de ingressos abre hoje às 10h no site da FIFA. Em Belo Horizonte, a greve de ônibus foi suspensa para assembleias, mas há paralisações dissidentes, e nova conciliação no TRT ocorre hoje; nenhum protesto ligado à Copa apareceu.",
+    "summary_en": "No relevant new security developments since the last check; general ticket sales open today at 10 a.m. Brasília time on FIFA's website. In Belo Horizonte, the bus strike was paused for union votes but breakaway stoppages continue, with a new labor-court conciliation hearing today; no Cup-related protest surfaced.",
     "top": [
      "2026-12-17-venda-geral-ingressos-21-dezembro",
-     "2026-12-19-bh-prefeitura-desconta-repasses-greve",
-     "2026-12-14-salvador-rodoviarios-possivel-greve"
+     "2026-12-20-bh-greve-suspensa-paralisacoes-dissidentes",
+     "2026-12-14-pf-drones-sorteio-rio"
     ],
-    "added": 0
+    "added": 1
    }
   }
  ],
