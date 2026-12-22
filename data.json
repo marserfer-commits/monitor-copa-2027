@@ -1041,17 +1041,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-22-manha",
+   "id": "2026-12-22-tarde",
    "data": {
-    "at": "2026-12-22T09:41:26Z",
-    "summary": "Verificação com poucas novidades: a Neo Química Arena esgotou os ingressos dos seus dez jogos, um estádio em Belém foi aprovado pela FIFA como possível base de seleções e o painel passou a registrar o alerta da FIFA contra golpes com ingressos. Não apareceu protesto nem convocação de greve nova ligada à Copa.",
-    "summary_en": "Quiet check: Neo Química Arena sold out its ten matches, a stadium in Belém was cleared by FIFA as a possible team base, and the dashboard now logs FIFA's warning about ticket scams. No new protest or strike call tied to the Cup surfaced.",
+    "at": "2026-12-22T20:50:00Z",
+    "summary": "Sem novidade relevante nesta verificação: as buscas trouxeram só matérias já registradas sobre ingressos, segurança e greves de ônibus. Não apareceu protesto nem convocação de greve nova ligada à Copa.",
+    "summary_en": "No relevant news in this check: searches only turned up stories already logged on tickets, security and bus strikes. No new protest or strike call tied to the Cup surfaced.",
     "top": [
-     "2026-12-21-neo-quimica-arena-esgotada",
      "2026-12-21-venda-geral-aberta-limites",
+     "2026-12-21-neo-quimica-arena-esgotada",
      "2026-12-21-bh-greve-onibus-encerrada-acordo"
     ],
-    "added": 3
+    "added": 0
    }
   }
  ],
