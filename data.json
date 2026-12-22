@@ -1,6 +1,29 @@
 {
  "news": [
   {
+   "id": "2026-12-21-neo-quimica-arena-esgotada",
+   "data": {
+    "title": "Neo Química Arena esgota ingressos para os dez jogos da Copa em São Paulo",
+    "title_en": "São Paulo's Neo Química Arena sells out all ten of its World Cup matches",
+    "summary": "O estádio do Corinthians, em Itaquera, esgotou os ingressos das dez partidas que vai receber, entre elas seis da fase de grupos, uma semifinal e a disputa do terceiro lugar. Será o estádio com mais jogos do torneio, incluindo Brasil x Coreia do Norte em 29 de junho.",
+    "summary_en": "Corinthians' stadium in the Itaquera district has sold out all ten matches it will host, including six group-stage games, a semifinal and the third-place match. It will host more matches than any other venue, including Brazil vs. North Korea on June 29.",
+    "why": "Lotação máxima em todos os jogos de São Paulo exige planejamento de público, acesso e combate ao cambismo no entorno do estádio.",
+    "why_en": "Capacity crowds at every São Paulo match call for crowd, access and anti-scalping planning around the stadium.",
+    "category": "organizacao",
+    "level": "media",
+    "cities": [
+     "São Paulo"
+    ],
+    "teams": [
+     "brasil"
+    ],
+    "source": "VAVEL Brasil",
+    "url": "https://vavel.com/br/futebol/2026/12/21/corinthians/1284832-neo-quimica-arena-tem-ingressos-esgotados-para-todos-os-jogos-da-copa-do-mundo-feminina-de-2027.html",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22T09:41:26Z"
+   }
+  },
+  {
    "id": "2026-12-21-bh-greve-onibus-encerrada-acordo",
    "data": {
     "title": "Motoristas aceitam acordo no TRT e greve de ônibus na Grande BH é encerrada",
@@ -38,6 +61,25 @@
     "url": "https://exame.com/esporte/copa-feminina-2027-ingressos-publico-geral-como-comprar/",
     "date": "2026-12-21",
     "addedAt": "2026-12-21T15:40:00Z"
+   }
+  },
+  {
+   "id": "2026-12-20-belem-curuzu-aprovada-base",
+   "data": {
+    "title": "Estádio em Belém recebe nota máxima da FIFA como possível base de seleções",
+    "title_en": "Belém stadium gets FIFA's top rating as a possible team training base",
+    "summary": "O Estádio Curuzu, do Paysandu, em Belém, recebeu nota máxima na vistoria da FIFA para centros de treinamento das seleções. O Baenão, do Remo, também foi vistoriado e aguarda parecer.",
+    "summary_en": "Paysandu's Curuzu Stadium in Belém, in northern Brazil, received top marks in FIFA's inspection of training sites for participating teams. Remo's Baenão stadium was also inspected and awaits FIFA's decision.",
+    "why": "Bases fora das cidades-sede ampliam a área que as forças de segurança precisam cobrir com escoltas e proteção às delegações.",
+    "why_en": "Training bases outside host cities widen the area security forces must cover with escorts and team protection.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "O Liberal",
+    "url": "https://www.oliberal.com/esportes/paysandu/paysandu-curuzu-e-aprovada-na-fifa-e-pode-receber-selecoes-no-mundial-feminino-1.1206136",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-22T09:41:26Z"
    }
   },
   {
@@ -662,6 +704,25 @@
    }
   },
   {
+   "id": "2026-12-01-fifa-alerta-golpes-ingressos",
+   "data": {
+    "title": "FIFA alerta para sites falsos e golpes via Pix na venda de ingressos",
+    "title_en": "FIFA warns of fake websites and Pix payment scams in ticket sales",
+    "summary": "A FIFA reforça que os ingressos são vendidos apenas em fifa.com/tickets e que nenhum terceiro está autorizado a emiti-los. Os golpes apontados incluem páginas clonadas, cobranças por Pix ou boleto para contas de pessoas físicas, taxas falsas para 'furar fila' e envio de PDFs ou capturas de tela como se fossem ingressos.",
+    "summary_en": "FIFA stresses that tickets are sold only at fifa.com/tickets and that no third party is authorized to issue them. Flagged scams include cloned pages, payment requests via Pix (Brazil's instant-payment system) or boleto (bank slip) to personal accounts, fake 'skip the line' fees, and PDFs or screenshots passed off as tickets.",
+    "why": "Ingressos falsos podem gerar tumulto e barrados nos portões dos estádios em dias de jogo.",
+    "why_en": "Counterfeit tickets can cause disturbances and turned-away fans at stadium gates on match days.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [],
+    "source": "Terra",
+    "url": "https://www.terra.com.br/esportes/futebol/futebol-feminino/ingressos-da-copa-feminina-2027-saiba-como-comprar-sem-cair-em-golpes,33e8260b4a808349dbee70465251d119uwpo8bis.html",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-22T09:41:26Z"
+   }
+  },
+  {
    "id": "2026-12-01-pf-trajes-antibomba-vencidos",
    "data": {
     "title": "PF diz que trajes antibomba estão vencidos e pede verba para a Copa",
@@ -980,17 +1041,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-21-tarde",
+   "id": "2026-12-22-manha",
    "data": {
-    "at": "2026-12-21T20:50:00Z",
-    "summary": "A greve de ônibus na Grande BH terminou após acordo no TRT; a venda geral de ingressos segue aberta no site oficial da FIFA. Não houve outra novidade relevante de segurança nem apareceu protesto ligado à Copa.",
-    "summary_en": "The Belo Horizonte metro-area bus strike ended after a labor-court deal; general ticket sales remain open on FIFA's official site. There were no other relevant security developments, and no Cup-related protest surfaced.",
+    "at": "2026-12-22T09:41:26Z",
+    "summary": "Verificação com poucas novidades: a Neo Química Arena esgotou os ingressos dos seus dez jogos, um estádio em Belém foi aprovado pela FIFA como possível base de seleções e o painel passou a registrar o alerta da FIFA contra golpes com ingressos. Não apareceu protesto nem convocação de greve nova ligada à Copa.",
+    "summary_en": "Quiet check: Neo Química Arena sold out its ten matches, a stadium in Belém was cleared by FIFA as a possible team base, and the dashboard now logs FIFA's warning about ticket scams. No new protest or strike call tied to the Cup surfaced.",
     "top": [
-     "2026-12-21-bh-greve-onibus-encerrada-acordo",
+     "2026-12-21-neo-quimica-arena-esgotada",
      "2026-12-21-venda-geral-aberta-limites",
-     "2026-12-14-pf-drones-sorteio-rio"
+     "2026-12-21-bh-greve-onibus-encerrada-acordo"
     ],
-    "added": 1
+    "added": 3
    }
   }
  ],
