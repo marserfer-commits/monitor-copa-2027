@@ -896,6 +896,27 @@
    }
   },
   {
+   "id": "2026-11-24-sp-decreto-copa-diretrizes",
+   "data": {
+    "title": "Prefeitura de São Paulo publica decreto com regras municipais para a Copa",
+    "title_en": "São Paulo city government issues decree with local rules for the World Cup",
+    "summary": "Decreto municipal fixa diretrizes para a preparação da Copa em São Paulo, que terá 10 jogos na Neo Química Arena. O texto libera a FIFA e seus parceiros das restrições da Lei Cidade Limpa, permite a venda de bebida alcoólica no estádio e no Fan Festival e manda adaptar o calendário das escolas municipais.",
+    "summary_en": "A municipal decree sets guidelines for World Cup preparations in São Paulo, which will host 10 matches at Neo Química Arena. It exempts FIFA and its partners from the Clean City Law's advertising limits, allows alcohol sales at the stadium and the Fan Festival, and orders the city school calendar to be adjusted.",
+    "why": "Define as regras locais para estádio e Fan Festival, incluindo venda de álcool, que entram no planejamento de segurança e mobilidade dos dias de jogo.",
+    "why_en": "It sets the local rules for the stadium and Fan Festival, including alcohol sales, which feed into security and mobility planning for match days.",
+    "category": "leis",
+    "level": "baixa",
+    "cities": [
+     "São Paulo"
+    ],
+    "teams": [],
+    "source": "Metrópoles",
+    "url": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-publica-decreto-para-realizacao-da-copa-do-mundo-feminina",
+    "date": "2026-11-24",
+    "addedAt": "2026-12-23T20:50:00Z"
+   }
+  },
+  {
    "id": "2026-11-17-fifa-47-opcoes-base",
    "data": {
     "title": "FIFA amplia para 47 as opções de base para as seleções",
@@ -1083,17 +1104,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-23-manha",
+   "id": "2026-12-23-tarde",
    "data": {
-    "at": "2026-12-23T09:52:00Z",
-    "summary": "Sem novidade relevante nesta verificação: as buscas repetiram matérias já registradas sobre ingressos esgotados, segurança e greves de ônibus. Não apareceu protesto nem convocação de greve nova ligada à Copa.",
-    "summary_en": "No relevant news in this check: searches repeated stories already logged on sold-out tickets, security and bus strikes. No new protest or strike call tied to the Cup surfaced.",
+    "at": "2026-12-23T20:50:00Z",
+    "summary": "Verificação sem fato novo de segurança: entrou um decreto da Prefeitura de São Paulo com regras para estádio e Fan Festival, ainda não registrado. Não apareceu protesto nem greve nova ligada à Copa.",
+    "summary_en": "No new security development in this check: a São Paulo city decree with rules for the stadium and Fan Festival, not yet logged, was added. No new protest or strike tied to the Cup surfaced.",
     "top": [
-     "2026-12-21-venda-geral-aberta-limites",
-     "2026-12-21-neo-quimica-arena-esgotada",
-     "2026-12-21-bh-greve-onibus-encerrada-acordo"
+     "2026-12-23-repescagem-rabat-marrocos",
+     "2026-11-24-sp-decreto-copa-diretrizes",
+     "2026-12-22-porto-alegre-nova-secretaria-copa"
     ],
-    "added": 0
+    "added": 1
    }
   }
  ],
