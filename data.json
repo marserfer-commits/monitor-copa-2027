@@ -22,6 +22,27 @@
    }
   },
   {
+   "id": "2026-12-22-porto-alegre-nova-secretaria-copa",
+   "data": {
+    "title": "Porto Alegre troca o comando da secretaria municipal da Copa",
+    "title_en": "Porto Alegre names a new head for its city World Cup office",
+    "summary": "O prefeito Sebastião Melo e a vice-prefeita Betina Worm anunciaram Claudia Fachin como secretária extraordinária da Copa do Mundo Feminina 2027, pasta que prepara Porto Alegre para o torneio. Ela substitui Débora Garcia, que vai para o governo do estado como subsecretária de Esporte.",
+    "summary_en": "Mayor Sebastião Melo and Vice Mayor Betina Worm named Claudia Fachin head of Porto Alegre's special Women's World Cup 2027 office, which prepares the city for the tournament. She replaces Débora Garcia, who is moving to the Rio Grande do Sul state government as deputy sports secretary.",
+    "why": "Muda o interlocutor da prefeitura que coordena a preparação local da sede, o que pode exigir retomar contatos e acertos de planejamento.",
+    "why_en": "It changes the city official coordinating local preparations, which may mean renewing contacts and planning arrangements.",
+    "category": "governo",
+    "level": "baixa",
+    "cities": [
+     "Porto Alegre"
+    ],
+    "teams": [],
+    "source": "POA24horas",
+    "url": "https://poa24horas.com.br/politica/2026/12/melo-confirma-claudia-fachin-para-a-secretaria-extraordinaria-da-copa-do-mundo-feminina-2027/",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-23T15:39:00Z"
+   }
+  },
+  {
    "id": "2026-12-21-neo-quimica-arena-esgotada",
    "data": {
     "title": "Neo Química Arena esgota ingressos para os dez jogos da Copa em São Paulo",
