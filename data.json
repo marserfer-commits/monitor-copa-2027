@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-23-repescagem-rabat-marrocos",
+   "data": {
+    "title": "FIFA define Rabat, no Marrocos, como sede da repescagem final",
+    "title_en": "FIFA picks Rabat, Morocco, to host the final World Cup playoff",
+    "summary": "A FIFA anunciou que as três últimas vagas da Copa serão decididas em 26 de fevereiro de 2027, no Complexo de Futebol Mohammed VI, em Rabat, em jogos únicos. Disputam Áustria x El Salvador (vencedor vai ao grupo A, do Brasil), Venezuela x África do Sul (grupo D) e Haiti x Gana (grupo E).",
+    "summary_en": "FIFA announced that the last three World Cup spots will be decided in single games on February 26, 2027, at the Mohammed VI Football Complex in Rabat. The matchups are Austria vs. El Salvador (winner joins Group A, Brazil's group), Venezuela vs. South Africa (Group D) and Haiti vs. Ghana (Group E).",
+    "why": "Fecha a lista de seleções só no fim de fevereiro, o que deixa para depois o planejamento de segurança e logística de três delegações.",
+    "why_en": "The full list of teams will only be set in late February, which pushes back security and logistics planning for three delegations.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [],
+    "teams": [
+     "brasil"
+    ],
+    "source": "Lance!",
+    "url": "https://www.lance.com.br/copa-do-mundo-feminina/fifa-define-sede-e-data-da-repescagem-para-a-copa-do-mundo-feminina-de-2027.html",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T15:15:00Z"
+   }
+  },
+  {
    "id": "2026-12-21-neo-quimica-arena-esgotada",
    "data": {
     "title": "Neo Química Arena esgota ingressos para os dez jogos da Copa em São Paulo",
