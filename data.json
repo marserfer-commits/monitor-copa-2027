@@ -1041,11 +1041,11 @@
  ],
  "runs": [
   {
-   "id": "2026-12-22-tarde",
+   "id": "2026-12-23-manha",
    "data": {
-    "at": "2026-12-22T20:50:00Z",
-    "summary": "Sem novidade relevante nesta verificação: as buscas trouxeram só matérias já registradas sobre ingressos, segurança e greves de ônibus. Não apareceu protesto nem convocação de greve nova ligada à Copa.",
-    "summary_en": "No relevant news in this check: searches only turned up stories already logged on tickets, security and bus strikes. No new protest or strike call tied to the Cup surfaced.",
+    "at": "2026-12-23T09:52:00Z",
+    "summary": "Sem novidade relevante nesta verificação: as buscas repetiram matérias já registradas sobre ingressos esgotados, segurança e greves de ônibus. Não apareceu protesto nem convocação de greve nova ligada à Copa.",
+    "summary_en": "No relevant news in this check: searches repeated stories already logged on sold-out tickets, security and bus strikes. No new protest or strike call tied to the Cup surfaced.",
     "top": [
      "2026-12-21-venda-geral-aberta-limites",
      "2026-12-21-neo-quimica-arena-esgotada",
