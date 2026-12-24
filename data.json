@@ -1104,17 +1104,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-23-tarde",
+   "id": "2026-12-24-manha",
    "data": {
-    "at": "2026-12-23T20:50:00Z",
-    "summary": "Verificação sem fato novo de segurança: entrou um decreto da Prefeitura de São Paulo com regras para estádio e Fan Festival, ainda não registrado. Não apareceu protesto nem greve nova ligada à Copa.",
-    "summary_en": "No new security development in this check: a São Paulo city decree with rules for the stadium and Fan Festival, not yet logged, was added. No new protest or strike tied to the Cup surfaced.",
+    "at": "2026-12-24T09:42:00Z",
+    "summary": "Sem novidade relevante nesta verificação: as buscas trouxeram apenas fatos já registrados, como a repescagem em Rabat e o planejamento de segurança. Não apareceu protesto nem greve nova ligada à Copa.",
+    "summary_en": "No relevant news in this check: searches only returned items already logged, such as the playoff in Rabat and security planning. No new protest or strike tied to the Cup surfaced.",
     "top": [
      "2026-12-23-repescagem-rabat-marrocos",
-     "2026-11-24-sp-decreto-copa-diretrizes",
-     "2026-12-22-porto-alegre-nova-secretaria-copa"
+     "2026-12-22-porto-alegre-nova-secretaria-copa",
+     "2026-12-21-bh-greve-onibus-encerrada-acordo"
     ],
-    "added": 1
+    "added": 0
    }
   }
  ],
