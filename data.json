@@ -1104,11 +1104,11 @@
  ],
  "runs": [
   {
-   "id": "2026-12-26-manha",
+   "id": "2026-12-26-tarde",
    "data": {
-    "at": "2026-12-26T09:41:27Z",
-    "summary": "Sem novidade relevante na verificação da manhã: no recesso de fim de ano, as buscas só trouxeram fatos já registrados, como a repescagem em Rabat, a venda de ingressos e o plano federal de segurança. Não apareceu protesto nem greve nova ligada à Copa.",
-    "summary_en": "No relevant news in the morning check: during the year-end holiday lull, searches only returned items already logged, such as the playoff in Rabat, ticket sales and the federal security plan. No new protest or strike tied to the Cup surfaced.",
+    "at": "2026-12-26T20:41:28Z",
+    "summary": "Sem novidade relevante na verificação da tarde: em pleno recesso, as buscas só trouxeram fatos já registrados, como a repescagem em Rabat, a venda de ingressos e o planejamento federal de segurança. Não apareceu protesto nem greve nova ligada à Copa.",
+    "summary_en": "No relevant news in the afternoon check: in the middle of the holiday lull, searches only returned items already logged, such as the playoff in Rabat, ticket sales and federal security planning. No new protest or strike tied to the Cup surfaced.",
     "top": [
      "2026-12-23-repescagem-rabat-marrocos",
      "2026-12-22-porto-alegre-nova-secretaria-copa",
