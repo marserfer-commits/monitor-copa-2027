@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-25-fortaleza-tour-taca-janeiro",
+   "data": {
+    "title": "Fortaleza será ponto de partida do tour da taça da Copa em janeiro",
+    "title_en": "Fortaleza to kick off the World Cup trophy tour in January",
+    "summary": "Segundo O Povo, a turnê internacional da taça da Copa Feminina começa em Fortaleza na segunda semana de janeiro de 2027, organizada pela FIFA com a prefeitura. A exibição será na Praia de Iracema, com evento fechado para convidados e depois visitação aberta, ainda sem data exata.",
+    "summary_en": "According to the newspaper O Povo, the international tour of the Women's World Cup trophy will start in Fortaleza in the second week of January 2027, organized by FIFA with the city government. The trophy will be displayed in the Praia de Iracema neighborhood, first at a private event for guests and then open to the public; the exact date has not been announced.",
+    "why": "Evento público com a taça na Praia de Iracema exigirá planejamento de segurança e controle de público pela prefeitura e pelas forças locais.",
+    "why_en": "A public trophy display in Praia de Iracema will require security planning and crowd control by the city and local police.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [
+     "Fortaleza"
+    ],
+    "teams": [],
+    "source": "O Povo",
+    "url": "https://mais.opovo.com.br/jornal/esportes/2026/12/25/exclusivo-fortaleza-recebera-tour-da-taca-da-copa-do-mundo-feminina-em-janeiro.html",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-27T09:46:47Z"
+   }
+  },
+  {
    "id": "2026-12-23-repescagem-rabat-marrocos",
    "data": {
     "title": "FIFA define Rabat, no Marrocos, como sede da repescagem final",
@@ -1104,17 +1125,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-26-tarde",
+   "id": "2026-12-27-manha",
    "data": {
-    "at": "2026-12-26T20:41:28Z",
-    "summary": "Sem novidade relevante na verificação da tarde: em pleno recesso, as buscas só trouxeram fatos já registrados, como a repescagem em Rabat, a venda de ingressos e o planejamento federal de segurança. Não apareceu protesto nem greve nova ligada à Copa.",
-    "summary_en": "No relevant news in the afternoon check: in the middle of the holiday lull, searches only returned items already logged, such as the playoff in Rabat, ticket sales and federal security planning. No new protest or strike tied to the Cup surfaced.",
+    "at": "2026-12-27T09:46:47Z",
+    "summary": "Uma novidade na verificação da manhã: Fortaleza abrirá em janeiro o tour da taça da Copa, com exibição pública na Praia de Iracema. No recesso de fim de ano, não apareceu protesto nem greve nova ligada à Copa.",
+    "summary_en": "One new item in the morning check: Fortaleza will open the World Cup trophy tour in January, with a public display in Praia de Iracema. During the year-end holiday lull, no new protest or strike tied to the Cup surfaced.",
     "top": [
+     "2026-12-25-fortaleza-tour-taca-janeiro",
      "2026-12-23-repescagem-rabat-marrocos",
-     "2026-12-22-porto-alegre-nova-secretaria-copa",
-     "2026-12-21-bh-greve-onibus-encerrada-acordo"
+     "2026-12-22-porto-alegre-nova-secretaria-copa"
     ],
-    "added": 0
+    "added": 1
    }
   }
  ],
