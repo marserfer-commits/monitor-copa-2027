@@ -1,6 +1,34 @@
 {
  "news": [
   {
+   "id": "2026-12-28-atos-embaixada-consulado-eua-cuba",
+   "data": {
+    "title": "Ataque dos EUA a Cuba gera atos na embaixada em Brasília e no consulado em São Paulo",
+    "title_en": "U.S. strike on Cuba sparks protests at the embassy in Brasília and the consulate in São Paulo",
+    "summary": "Na manhã de 28/12, manifestantes protestaram em frente à Embaixada dos EUA em Brasília, onde a Polícia Militar do DF contou cerca de 20 pessoas e acompanhou o ato sem confronto, e diante do Consulado-Geral dos EUA em São Paulo. Houve ato também na Praça Sete, em Belo Horizonte, e outros foram marcados para o mesmo dia em Fortaleza (Praça da Gentilândia), Salvador (Estação da Lapa), Rio de Janeiro (Cinelândia) e na Embaixada de Cuba, em Brasília.",
+    "summary_en": "On the morning of Dec. 28, protesters rallied outside the U.S. Embassy in Brasília, where the Federal District Military Police (PMDF) counted about 20 people and monitored the event with no clashes, and outside the U.S. Consulate General in São Paulo. There was also a rally at Praça Sete in Belo Horizonte, and more were scheduled for the same day in Fortaleza (Praça da Gentilândia), Salvador (Lapa Station), Rio de Janeiro (Cinelândia) and at the Cuban Embassy in Brasília.",
+    "why": "A tensão internacional abre uma nova pauta de atos contra os EUA em cidades-sede, a ser acompanhada no planejamento de segurança de representações diplomáticas e eventos ligados à Copa.",
+    "why_en": "The international tension opens a new wave of anti-U.S. protests in host cities that security planners will need to track for diplomatic missions and Cup-related events.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Brasília",
+     "São Paulo",
+     "Belo Horizonte",
+     "Fortaleza",
+     "Salvador",
+     "Rio de Janeiro"
+    ],
+    "teams": [
+     "eua"
+    ],
+    "source": "Metrópoles; TVT News; Farol da Bahia",
+    "url": "https://www.metropoles.com/distrito-federal/manifestantes-fazem-ato-em-brasilia-contra-ataque-dos-eua-a-cuba",
+    "date": "2026-12-28",
+    "addedAt": "2026-12-28T20:55:00Z"
+   }
+  },
+  {
    "id": "2026-12-25-fortaleza-tour-taca-janeiro",
    "data": {
     "title": "Fortaleza será ponto de partida do tour da taça da Copa em janeiro",
@@ -997,6 +1025,27 @@
    }
   },
   {
+   "id": "2026-11-01-ceara-lei-transporte-gratuito-feriado",
+   "data": {
+    "title": "Assembleia do Ceará aprova transporte gratuito e possibilidade de feriado nos jogos em Fortaleza",
+    "title_en": "Ceará legislature approves free transit and a possible holiday on Fortaleza match days",
+    "summary": "A Assembleia Legislativa do Ceará aprovou em 29/10 projeto que dá gratuidade no transporte público estadual a torcedores com ingresso, credenciados da FIFA e voluntários, nas condições que o Executivo definir em regulamento. O texto também permite ao governo decretar feriado e ajustar o calendário da rede estadual de ensino nos dias de eventos oficiais, sem caráter automático, com efeitos até o fim de 2027.",
+    "summary_en": "The Ceará state legislature (Alece) approved on Oct. 29 a bill granting free state public transit to ticket holders, FIFA-accredited staff and volunteers, under rules the state government will set. It also lets the governor declare holidays and adjust the state school calendar on official event days, though neither is automatic, with effects through the end of 2027.",
+    "why": "Gratuidade e eventual feriado mudam a demanda de transporte e o fluxo de público no entorno do Castelão nos dias de jogo.",
+    "why_en": "Free transit and a possible holiday would change transit demand and crowd flow around Castelão stadium on match days.",
+    "category": "leis",
+    "level": "baixa",
+    "cities": [
+     "Fortaleza"
+    ],
+    "teams": [],
+    "source": "O Povo",
+    "url": "https://mais.opovo.com.br/jornal/cidades/2026/11/01/alece-aprova-lei-que-preve-transporte-gratuito-e-feriado-na-copa-do-mundo-feminina-de-2027.html",
+    "date": "2026-11-01",
+    "addedAt": "2026-12-28T20:55:00Z"
+   }
+  },
+  {
    "id": "2026-10-19-mprj-mjsp-violencia-genero-copa",
    "data": {
     "title": "MP do Rio e Ministério da Justiça discutem prevenção de violência contra mulheres na Copa",
@@ -1125,17 +1174,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-28-manha",
+   "id": "2026-12-28-tarde",
    "data": {
-    "at": "2026-12-28T09:41:50Z",
-    "summary": "Sem novidade relevante na verificação da manhã: as buscas trouxeram só fatos já registrados, como a repescagem em Rabat, o plano federal de segurança e os alertas de golpes com ingressos. Não apareceu protesto, greve nem alerta novo ligado à Copa.",
-    "summary_en": "No relevant news in the morning check: searches returned only items already logged, such as the playoff in Rabat, the federal security plan and the ticket-scam warnings. No new protest, strike or alert tied to the Cup surfaced.",
+    "at": "2026-12-28T20:55:00Z",
+    "summary": "Atos contra o ataque dos EUA a Cuba ocorreram nesta segunda em Brasília, São Paulo e Belo Horizonte, com outros marcados em cidades-sede, todos sem confronto relatado. Entrou também a lei cearense que prevê transporte gratuito nos jogos em Fortaleza; não houve greve nova ligada à Copa.",
+    "summary_en": "Protests against the U.S. strike on Cuba took place Monday in Brasília, São Paulo and Belo Horizonte, with more scheduled in host cities, none with reported clashes. Also logged: a Ceará law providing free transit on Fortaleza match days; no new Cup-related strike.",
     "top": [
+     "2026-12-28-atos-embaixada-consulado-eua-cuba",
      "2026-12-25-fortaleza-tour-taca-janeiro",
-     "2026-12-23-repescagem-rabat-marrocos",
-     "2026-12-22-porto-alegre-nova-secretaria-copa"
+     "2026-12-23-repescagem-rabat-marrocos"
     ],
-    "added": 0
+    "added": 2
    }
   }
  ],
