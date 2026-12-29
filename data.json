@@ -1174,17 +1174,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-28-tarde",
+   "id": "2026-12-29-manha",
    "data": {
-    "at": "2026-12-28T20:55:00Z",
-    "summary": "Atos contra o ataque dos EUA a Cuba ocorreram nesta segunda em Brasília, São Paulo e Belo Horizonte, com outros marcados em cidades-sede, todos sem confronto relatado. Não houve greve nova ligada à Copa.",
-    "summary_en": "Protests against the U.S. strike on Cuba took place Monday in Brasília, São Paulo and Belo Horizonte, with more scheduled in host cities, none with reported clashes. No new Cup-related strike.",
+    "at": "2026-12-29T09:42:00Z",
+    "summary": "Sem novidade relevante na verificação da manhã: as buscas trouxeram só desdobramentos já registrados dos atos de 28/12 contra o ataque dos EUA a Cuba, que seguem sem confronto relatado e sem ligação com a Copa. Não apareceu protesto, greve ou alerta novo ligado ao torneio.",
+    "summary_en": "No relevant news in the morning check: searches only returned follow-ups on the Dec. 28 protests against the U.S. strike on Cuba, already logged, which remain without reported clashes and without any link to the Cup. No new protest, strike or alert tied to the tournament surfaced.",
     "top": [
      "2026-12-28-atos-embaixada-consulado-eua-cuba",
      "2026-12-25-fortaleza-tour-taca-janeiro",
      "2026-12-23-repescagem-rabat-marrocos"
     ],
-    "added": 2
+    "added": 0
    }
   }
  ],
