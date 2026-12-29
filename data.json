@@ -1,6 +1,52 @@
 {
  "news": [
   {
+   "id": "2026-12-29-porto-alegre-ato-consulado-eua-cuba",
+   "data": {
+    "title": "Atos contra o ataque a Cuba chegam ao consulado dos EUA em Porto Alegre, e Rio e BH têm novos atos marcados",
+    "title_en": "Protests over the Cuba strike reach the U.S. consulate in Porto Alegre, with new rallies set in Rio and Belo Horizonte",
+    "summary": "Cerca de 300 pessoas protestaram por volta do meio-dia de 29/12 em frente ao Consulado dos EUA em Porto Alegre, de forma pacífica e sem confusões, segundo o ICL Notícias; manifestantes queimaram bandeiras americanas e uma foto de Donald Trump. Movimentos populares também convocaram para 29/12 atos na Cinelândia, no Rio (15h, com caminhada até o Consulado dos EUA), e na Praça Sete, em Belo Horizonte (17h30).",
+    "summary_en": "About 300 people protested around noon on Dec. 29 outside the U.S. Consulate in Porto Alegre, peacefully and without clashes, according to ICL Notícias; protesters burned U.S. flags and a photo of Donald Trump. Grassroots movements also called rallies for Dec. 29 at Cinelândia square in Rio de Janeiro (3 p.m., with a march to the U.S. Consulate) and at Praça Sete in Belo Horizonte (5:30 p.m.).",
+    "why": "Os atos contra os EUA se espalham por mais cidades-sede, com foco em representações diplomáticas americanas, o que entra no acompanhamento de segurança dessas áreas.",
+    "why_en": "Anti-U.S. rallies are spreading to more host cities and targeting U.S. diplomatic posts, which security planners need to track for those areas.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Porto Alegre",
+     "Rio de Janeiro",
+     "Belo Horizonte"
+    ],
+    "teams": [
+     "eua"
+    ],
+    "source": "ICL Notícias; Brasil de Fato",
+    "url": "https://iclnoticias.com.br/protesto-porto-alegre-ataques-dos-eua-cuba/",
+    "date": "2026-12-29",
+    "addedAt": "2026-12-29T20:41:41Z"
+   }
+  },
+  {
+   "id": "2026-12-29-rio-greve-rodoviarios-48-linhas",
+   "data": {
+    "title": "Greve de rodoviários tira 48 linhas de ônibus de circulação no Rio",
+    "title_en": "Bus drivers' strike pulls 48 bus lines off the road in Rio",
+    "summary": "Motoristas de duas empresas pararam em 29/12 por atraso de salários e vale-alimentação, afetando cerca de 48 linhas nas zonas Norte, Oeste e Central. O sindicato das empresas, Rio Ônibus, culpa atrasos nos subsídios da prefeitura; a prefeitura nega a relação, diz que pagar salários cabe às empresas e chama a greve de injustificada.",
+    "summary_en": "Drivers at two companies walked off the job on Dec. 29 over late wages and meal allowances, affecting about 48 lines in Rio's North, West and Central zones. The bus operators' association, Rio Ônibus, blames late city subsidy payments; city hall denies the link, says paying wages is the companies' job, and calls the strike unjustified.",
+    "why": "O impasse financeiro entre prefeitura e empresas de ônibus mostra um risco de paralisações no transporte da cidade que recebe a abertura e a final.",
+    "why_en": "The funding dispute between city hall and bus operators points to a risk of transit stoppages in the city hosting the opening match and the final.",
+    "category": "cidades",
+    "level": "media",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "Brasil em Folhas",
+    "url": "https://brasilemfolhas.com.br/2026/12/greve-de-rodoviarios-afeta-48-linhas-de-onibus-no-rio/",
+    "date": "2026-12-29",
+    "addedAt": "2026-12-29T20:41:41Z"
+   }
+  },
+  {
    "id": "2026-12-28-atos-embaixada-consulado-eua-cuba",
    "data": {
     "title": "Ataque dos EUA a Cuba gera atos na embaixada em Brasília e no consulado em São Paulo",
@@ -1174,17 +1220,16 @@
  ],
  "runs": [
   {
-   "id": "2026-12-29-manha",
+   "id": "2026-12-29-tarde",
    "data": {
-    "at": "2026-12-29T09:42:00Z",
-    "summary": "Sem novidade relevante na verificação da manhã: as buscas trouxeram só desdobramentos já registrados dos atos de 28/12 contra o ataque dos EUA a Cuba, que seguem sem confronto relatado e sem ligação com a Copa. Não apareceu protesto, greve ou alerta novo ligado ao torneio.",
-    "summary_en": "No relevant news in the morning check: searches only returned follow-ups on the Dec. 28 protests against the U.S. strike on Cuba, already logged, which remain without reported clashes and without any link to the Cup. No new protest, strike or alert tied to the tournament surfaced.",
+    "at": "2026-12-29T20:41:41Z",
+    "summary": "Os atos contra o ataque dos EUA a Cuba chegaram a Porto Alegre, com cerca de 300 pessoas diante do consulado americano, sem confusão, e novos atos marcados no Rio e em BH. No Rio, uma greve de rodoviários tirou 48 linhas de ônibus de circulação.",
+    "summary_en": "Protests over the U.S. strike on Cuba reached Porto Alegre, where about 300 people rallied peacefully outside the U.S. consulate, with more rallies set in Rio and Belo Horizonte. In Rio, a bus drivers' strike pulled 48 bus lines off the road.",
     "top": [
-     "2026-12-28-atos-embaixada-consulado-eua-cuba",
-     "2026-12-25-fortaleza-tour-taca-janeiro",
-     "2026-12-23-repescagem-rabat-marrocos"
+     "2026-12-29-porto-alegre-ato-consulado-eua-cuba",
+     "2026-12-29-rio-greve-rodoviarios-48-linhas"
     ],
-    "added": 0
+    "added": 2
    }
   }
  ],
