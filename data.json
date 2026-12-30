@@ -1243,16 +1243,16 @@
  ],
  "runs": [
   {
-   "id": "2026-12-30-manha",
+   "id": "2026-12-30-tarde",
    "data": {
-    "at": "2026-12-30T09:41:00Z",
-    "summary": "Única novidade: o ato de 29/12 no Rio contra o ataque dos EUA a Cuba reuniu centenas de pessoas na Cinelândia e seguiu até o consulado americano, sem incidentes relatados. Não apareceu protesto, greve ou alerta novo ligado diretamente à Copa.",
-    "summary_en": "Only new item: the Dec. 29 rally in Rio against the U.S. strike on Cuba drew hundreds in Cinelândia and marched to the U.S. consulate, with no incidents reported. No new protest, strike or alert directly tied to the Cup surfaced.",
+    "at": "2026-12-30T20:41:35Z",
+    "summary": "Sem novidade relevante sobre a organização da Copa nesta verificação. Não apareceu protesto, greve ou alerta novo ligado ao evento nas cidades-sede.",
+    "summary_en": "No relevant news on World Cup organization in this check. No new protest, strike or alert tied to the tournament surfaced in the host cities.",
     "top": [
-     "2026-12-29-rio-ato-cinelandia-consulado-eua",
-     "2026-12-29-rio-greve-rodoviarios-48-linhas"
+     "2026-12-29-rio-greve-rodoviarios-48-linhas",
+     "2026-12-29-rio-ato-cinelandia-consulado-eua"
     ],
-    "added": 1
+    "added": 0
    }
   }
  ],
