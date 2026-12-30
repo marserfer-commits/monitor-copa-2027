@@ -1,6 +1,29 @@
 {
  "news": [
   {
+   "id": "2026-12-29-rio-ato-cinelandia-consulado-eua",
+   "data": {
+    "title": "Ato contra o ataque a Cuba reúne centenas no Rio e segue até o consulado dos EUA",
+    "title_en": "Rally against the Cuba strike draws hundreds in Rio and marches to the U.S. consulate",
+    "summary": "Centenas de pessoas se reuniram em 29/12 nas escadarias do Palácio Pedro Ernesto, na Cinelândia, no Rio, e caminharam até o Consulado dos EUA, a poucos metros, em protesto contra o ataque americano a Cuba, segundo a Sputnik Brasil. O texto não relata incidentes e cita atos convocados também em São Paulo, Porto Alegre e Belo Horizonte, sem datas.",
+    "summary_en": "Hundreds of people gathered on Dec. 29 on the steps of the Pedro Ernesto Palace in Cinelândia, downtown Rio, and marched to the nearby U.S. Consulate to protest the U.S. strike on Cuba, according to Sputnik Brasil. The report mentions no incidents and says rallies were also called in São Paulo, Porto Alegre and Belo Horizonte, without dates.",
+    "why": "Mostra atos recorrentes diante de representações dos EUA em cidades-sede, ponto a acompanhar no planejamento de segurança.",
+    "why_en": "It shows recurring rallies outside U.S. diplomatic posts in host cities, a point to track in security planning.",
+    "category": "protestos",
+    "level": "media",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [
+     "eua"
+    ],
+    "source": "Sputnik Brasil (via Tribuna do Agreste)",
+    "url": "https://www.tribunadoagreste.com.br/geral/2026/12/29/1055803-ato-no-rio-manifesta-apoio-a-cuba-e-critica-acao-dos-estados-unidos",
+    "date": "2026-12-29",
+    "addedAt": "2026-12-30T09:41:00Z"
+   }
+  },
+  {
    "id": "2026-12-29-porto-alegre-ato-consulado-eua-cuba",
    "data": {
     "title": "Atos contra o ataque a Cuba chegam ao consulado dos EUA em Porto Alegre, e Rio e BH têm novos atos marcados",
@@ -1220,16 +1243,16 @@
  ],
  "runs": [
   {
-   "id": "2026-12-29-tarde",
+   "id": "2026-12-30-manha",
    "data": {
-    "at": "2026-12-29T20:41:41Z",
-    "summary": "Os atos contra o ataque dos EUA a Cuba chegaram a Porto Alegre, com cerca de 300 pessoas diante do consulado americano, sem confusão, e novos atos marcados no Rio e em BH. No Rio, uma greve de rodoviários tirou 48 linhas de ônibus de circulação.",
-    "summary_en": "Protests over the U.S. strike on Cuba reached Porto Alegre, where about 300 people rallied peacefully outside the U.S. consulate, with more rallies set in Rio and Belo Horizonte. In Rio, a bus drivers' strike pulled 48 bus lines off the road.",
+    "at": "2026-12-30T09:41:00Z",
+    "summary": "Única novidade: o ato de 29/12 no Rio contra o ataque dos EUA a Cuba reuniu centenas de pessoas na Cinelândia e seguiu até o consulado americano, sem incidentes relatados. Não apareceu protesto, greve ou alerta novo ligado diretamente à Copa.",
+    "summary_en": "Only new item: the Dec. 29 rally in Rio against the U.S. strike on Cuba drew hundreds in Cinelândia and marched to the U.S. consulate, with no incidents reported. No new protest, strike or alert directly tied to the Cup surfaced.",
     "top": [
-     "2026-12-29-porto-alegre-ato-consulado-eua-cuba",
+     "2026-12-29-rio-ato-cinelandia-consulado-eua",
      "2026-12-29-rio-greve-rodoviarios-48-linhas"
     ],
-    "added": 2
+    "added": 1
    }
   }
  ],
