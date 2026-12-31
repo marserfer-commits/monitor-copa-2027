@@ -1222,6 +1222,27 @@
    }
   },
   {
+   "id": "2026-06-29-salvador-fan-festival-comercio",
+   "data": {
+    "title": "Salvador escolhe a Praça Maria Felipa, no Comércio, para o Fan Festival da Copa",
+    "title_en": "Salvador picks Praça Maria Felipa, in the Comércio district, for its World Cup Fan Festival",
+    "summary": "A Prefeitura de Salvador anunciou que o Fan Festival será na Praça Maria Felipa, no bairro do Comércio, com telões para os jogos e atrações culturais; datas e capacidade não foram informadas. A prefeitura também cita melhorias no acesso à Arena Fonte Nova, uma linha de BRT, operações de trânsito nos dias de jogo e cadastro prévio de ambulantes.",
+    "summary_en": "Salvador city hall announced that the Fan Festival will be held at Praça Maria Felipa, in the Comércio district, with big screens for the matches and cultural events; dates and capacity were not given. The city also cited better access to Arena Fonte Nova, a BRT (bus rapid transit) line, match-day traffic operations and advance registration of street vendors.",
+    "why": "Define um segundo ponto de grande concentração de público na cidade, além do estádio, a ser coberto pelo planejamento de segurança e trânsito.",
+    "why_en": "It sets a second major crowd hub in the city, besides the stadium, that security and traffic planning will need to cover.",
+    "category": "cidades",
+    "level": "baixa",
+    "cities": [
+     "Salvador"
+    ],
+    "teams": [],
+    "source": "Blog Andrea Velame, com informações da Prefeitura de Salvador",
+    "url": "https://andreavelame.com.br/salvador-intensifica-preparativos-para-a-copa-do-mundo-feminina-de-2027-e-anuncia-fan-festival-no-comercio/",
+    "date": "2026-06-29",
+    "addedAt": "2026-12-31T20:55:00Z"
+   }
+  },
+  {
    "id": "2026-06-02-lei-geral-copa-15421",
    "data": {
     "title": "Lei Geral da Copa Feminina entra em vigor",
@@ -1264,11 +1285,11 @@
  ],
  "runs": [
   {
-   "id": "2026-12-31-manha",
+   "id": "2026-12-31-tarde",
    "data": {
-    "at": "2026-12-31T09:52:00Z",
-    "summary": "A verificação registrou o novo acordo entre o governo do Rio, o consórcio do Maracanã e a FIFA para aluguel e operação do estádio na Copa. Não houve outra novidade relevante nem novo protesto ligado ao torneio.",
-    "summary_en": "This check logged the new deal among Rio's state government, the Maracanã operator and FIFA on renting and running the stadium during the World Cup. There was no other significant news and no new protest tied to the tournament.",
+    "at": "2026-12-31T20:55:00Z",
+    "summary": "Verificação de fim de ano sem novidade relevante sobre a organização da Copa e sem novos protestos nas cidades-sede além dos atos já noticiados.",
+    "summary_en": "Year-end check found no relevant new developments in World Cup preparations and no new protests in host cities beyond rallies already reported.",
     "top": [
      "2026-12-30-maracana-novo-acordo-aluguel-fifa",
      "2026-12-29-rio-greve-rodoviarios-48-linhas",
