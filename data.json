@@ -1,6 +1,27 @@
 {
  "news": [
   {
+   "id": "2026-12-30-maracana-novo-acordo-aluguel-fifa",
+   "data": {
+    "title": "Rio e consórcio do Maracanã fecham com a FIFA novo acordo de aluguel e operação do estádio na Copa",
+    "title_en": "Rio state and Maracanã operator sign new rental and operations deal with FIFA for the World Cup",
+    "summary": "O governo do Rio e o Consórcio Fla-Flu assinaram em 30/12 um novo aditivo com a FIFA: o aluguel passa a US$ 400 mil na abertura e na final e US$ 300 mil nos outros sete jogos, ante US$ 190 mil fixos antes. O consórcio será a Autoridade do Estádio, responsável por entregar, gerir e operar o Maracanã no torneio, com o estado como coordenador e responsável subsidiário; o estado também compra 36 mil ingressos (4 mil por jogo) por R$ 4,32 milhões.",
+    "summary_en": "Rio de Janeiro's state government and the Fla-Flu Consortium, which runs Maracanã, signed a new amendment with FIFA on Dec. 30: rent rises to US$400,000 for the opening match and the final and US$300,000 for each of the other seven games, up from a flat US$190,000. The consortium becomes the Stadium Authority, responsible for delivering, managing and operating Maracanã during the tournament, with the state as coordinator and secondarily liable; the state is also buying 36,000 tickets (4,000 per match) for R$4.32 million (about US$780,000).",
+    "why": "Define quem responde pela operação do estádio da abertura e da final, interlocutor direto das forças de segurança nos dias de jogo.",
+    "why_en": "It settles who is in charge of operating the stadium for the opener and the final, the direct counterpart for security forces on match days.",
+    "category": "organizacao",
+    "level": "baixa",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "Diário do Grande ABC",
+    "url": "https://dgabc.com.br/Noticia/4377123/copa-feminina-governo-e-consorcio-fla-flu-fazem-acordo-mais-rentavel-por-aluguel-do-maracana",
+    "date": "2026-12-30",
+    "addedAt": "2026-12-31T09:52:00Z"
+   }
+  },
+  {
    "id": "2026-12-29-rio-ato-cinelandia-consulado-eua",
    "data": {
     "title": "Ato contra o ataque a Cuba reúne centenas no Rio e segue até o consulado dos EUA",
@@ -1243,16 +1264,17 @@
  ],
  "runs": [
   {
-   "id": "2026-12-30-tarde",
+   "id": "2026-12-31-manha",
    "data": {
-    "at": "2026-12-30T20:41:35Z",
-    "summary": "Sem novidade relevante sobre a organização da Copa nesta verificação. Não apareceu protesto, greve ou alerta novo ligado ao evento nas cidades-sede.",
-    "summary_en": "No relevant news on World Cup organization in this check. No new protest, strike or alert tied to the tournament surfaced in the host cities.",
+    "at": "2026-12-31T09:52:00Z",
+    "summary": "A verificação registrou o novo acordo entre o governo do Rio, o consórcio do Maracanã e a FIFA para aluguel e operação do estádio na Copa. Não houve outra novidade relevante nem novo protesto ligado ao torneio.",
+    "summary_en": "This check logged the new deal among Rio's state government, the Maracanã operator and FIFA on renting and running the stadium during the World Cup. There was no other significant news and no new protest tied to the tournament.",
     "top": [
+     "2026-12-30-maracana-novo-acordo-aluguel-fifa",
      "2026-12-29-rio-greve-rodoviarios-48-linhas",
-     "2026-12-29-rio-ato-cinelandia-consulado-eua"
+     "2026-12-29-porto-alegre-ato-consulado-eua-cuba"
     ],
-    "added": 0
+    "added": 1
    }
   }
  ],
