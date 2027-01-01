@@ -1306,11 +1306,11 @@
  ],
  "runs": [
   {
-   "id": "2027-01-01-manha",
+   "id": "2027-01-01-tarde",
    "data": {
-    "at": "2027-01-01T09:42:00Z",
-    "summary": "Primeira verificação de 2027 sem novidade relevante sobre a organização da Copa e sem novos protestos nas cidades-sede; a terceira fase de venda de ingressos segue aberta até 23 de março.",
-    "summary_en": "The first check of 2027 found no relevant new developments in World Cup preparations and no new protests in host cities; the third ticket sales phase remains open through March 23.",
+    "at": "2027-01-01T20:52:00Z",
+    "summary": "Verificação da tarde de 1º de janeiro sem novidade relevante sobre a organização da Copa e sem novos protestos nas cidades-sede além dos atos já noticiados.",
+    "summary_en": "The Jan. 1 afternoon check found no relevant new developments in World Cup preparations and no new protests in host cities beyond rallies already reported.",
     "top": [
      "2026-12-30-maracana-novo-acordo-aluguel-fifa",
      "2026-12-29-rio-greve-rodoviarios-48-linhas",
