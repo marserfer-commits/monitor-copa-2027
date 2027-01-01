@@ -1,6 +1,28 @@
 {
  "radar": [
   {
+   "id": "2026-12-29-porto-alegre-ato-consulado-eua-cuba",
+   "data": {
+    "title": "Ato contra o ataque a Cuba reúne manifestantes diante do consulado dos EUA em Porto Alegre",
+    "title_en": "Rally against the strike on Cuba gathers protesters outside the U.S. consulate in Porto Alegre",
+    "summary": "Vídeos publicados no Facebook e no Instagram mostram um ato em defesa de Cuba em frente ao consulado dos Estados Unidos em Porto Alegre, com multidão e bandeiras. O ato faz parte da série de manifestações contra o ataque dos EUA a Cuba em cidades brasileiras no fim de dezembro.",
+    "summary_en": "Videos posted on Facebook and Instagram show a pro-Cuba rally outside the U.S. consulate in Porto Alegre, with a crowd and flags. It was part of a series of demonstrations in Brazilian cities in late December against the U.S. strike on Cuba.",
+    "theme": "protestos",
+    "city": "Porto Alegre",
+    "place": "Consulado dos Estados Unidos",
+    "date": "2026-12-29",
+    "time": "",
+    "network": "Facebook, Instagram",
+    "reports": 2,
+    "status": "confirmado",
+    "level": "media",
+    "check": "Duas publicações em redes diferentes. A imprensa noticiou os atos contra o ataque a Cuba em representações dos EUA, inclusive em Porto Alegre.",
+    "check_en": "Two posts on different networks. Press outlets reported the rallies against the strike on Cuba at U.S. diplomatic posts, including Porto Alegre.",
+    "url": "",
+    "addedAt": "2027-01-01T14:38:00Z"
+   }
+  },
+  {
    "id": "2026-12-14-fila-falhas-pre-venda-ingressos",
    "data": {
     "title": "Fila longa e falhas no site marcam a pré-venda de ingressos",
@@ -47,11 +69,11 @@
  ],
  "radar_runs": [
   {
-   "id": "2026-12-17",
+   "id": "2027-01-01",
    "data": {
-    "at": "2026-12-17T23:36:00Z",
-    "summary": "Primeira coleta, no X: muitos relatos de fila longa e falhas no site na pré-venda de ingressos, ao lado de quem conseguiu comprar. Há cambistas oferecendo ingressos da final pelas redes, fora do canal oficial.",
-    "summary_en": "First collection, on X: many posts about long queues and site glitches in the ticket presale, alongside fans who managed to buy. Scalpers are offering final tickets on social media, outside the official channel."
+    "at": "2027-01-01T14:38:00Z",
+    "summary": "Coleta de 26/12 a 01/01 no Instagram, no Facebook e no Threads registrou o ato contra o ataque a Cuba diante do consulado dos EUA em Porto Alegre. Não houve relatos de golpes com ingressos, greves, drones ou problemas de estrutura ligados à Copa.",
+    "summary_en": "A Dec. 26 to Jan. 1 sweep of Instagram, Facebook and Threads logged the rally against the strike on Cuba outside the U.S. consulate in Porto Alegre. There were no reports of World Cup ticket scams, strikes, drones or infrastructure problems."
    }
   }
  ]
