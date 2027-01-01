@@ -140,6 +140,27 @@
    }
   },
   {
+   "id": "2026-12-23-rio-taxa-turismo-marco-2027",
+   "data": {
+    "title": "Rio sanciona taxa de turismo que valerá durante a Copa",
+    "title_en": "Rio enacts a tourist tax that will apply during the World Cup",
+    "summary": "A Prefeitura do Rio sancionou lei que cria taxa diária de R$ 20 para turistas que moram no exterior e R$ 10 para visitantes de outros estados, cobrada por dia de hospedagem a partir de 23 de março de 2027. A cobrança é limitada a sete dias e recolhida por hotéis, aluguéis de temporada e operadoras de cruzeiro; residentes no estado, menores de 12 anos e trabalhadores de eventos são isentos.",
+    "summary_en": "Rio de Janeiro's city government enacted a law creating a daily tax of R$20 (Brazilian reais) for tourists who live abroad and R$10 for visitors from other Brazilian states, charged per night of lodging starting March 23, 2027. It is capped at seven days and collected by hotels, short-term rentals and cruise operators; state residents, children under 12 and event workers are exempt.",
+    "why": "A taxa estará em vigor durante os jogos no Rio e será cobrada de torcedores estrangeiros e de equipes que se hospedarem na cidade.",
+    "why_en": "The tax will be in force during the Rio matches and will apply to foreign fans and staff lodging in the city.",
+    "category": "cidades",
+    "level": "baixa",
+    "cities": [
+     "Rio de Janeiro"
+    ],
+    "teams": [],
+    "source": "SBT News / Agência Brasil",
+    "url": "https://sbtnews.sbt.com.br/noticia/brasil/rio-sanciona-taxa-de-turismo-de-ate-r-20-por-dia-para-visitantes",
+    "date": "2026-12-23",
+    "addedAt": "2027-01-01T14:38:00Z"
+   }
+  },
+  {
    "id": "2026-12-23-repescagem-rabat-marrocos",
    "data": {
     "title": "FIFA define Rabat, no Marrocos, como sede da repescagem final",
