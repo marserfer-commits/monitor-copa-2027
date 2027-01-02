@@ -1306,11 +1306,11 @@
  ],
  "runs": [
   {
-   "id": "2027-01-01-tarde",
+   "id": "2027-01-02-manha",
    "data": {
-    "at": "2027-01-01T20:52:00Z",
-    "summary": "Verificação da tarde de 1º de janeiro sem novidade relevante sobre a organização da Copa e sem novos protestos nas cidades-sede além dos atos já noticiados.",
-    "summary_en": "The Jan. 1 afternoon check found no relevant new developments in World Cup preparations and no new protests in host cities beyond rallies already reported.",
+    "at": "2027-01-02T09:42:00Z",
+    "summary": "Verificação da manhã de 2 de janeiro sem novidade relevante sobre a organização da Copa e sem novos protestos nas cidades-sede além dos atos já noticiados.",
+    "summary_en": "The Jan. 2 morning check found no relevant new developments in World Cup preparations and no new protests in host cities beyond rallies already reported.",
     "top": [
      "2026-12-30-maracana-novo-acordo-aluguel-fifa",
      "2026-12-29-rio-greve-rodoviarios-48-linhas",
